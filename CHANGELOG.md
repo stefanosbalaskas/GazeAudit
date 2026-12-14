@@ -7,9 +7,9 @@ state containing this entry is not, by itself, evidence that `v0.1.0` has been t
 that a GitHub Release, PyPI distribution, DOI, or archival deposit exists. Those are
 separate publication actions performed only after the release-candidate gate succeeds.
 
-## 0.3.0 — stable-version candidate, unpublished
+## 0.3.0 — 2026-12-14
 
-- Prepare synchronized version and citation metadata for the next release; no release or DOI is claimed.
+- Publish the exact qualified tag to GitHub and PyPI via separately controlled workflows; public-download verification passed on all supported Python versions. Archival DOI remains separate.
 - Qualify the preceding development implementation on all four supported Python versions, with 1,770 tests passed per version and three separate live interoperability tests.
 - Preserve the successful hosted replay of 2,640 synthetic datasets and the native Korthals quality audit (60/60 reference checks, ten participants, twelve validation blocks), with scope restrictions documented in the evidence directory.
 
