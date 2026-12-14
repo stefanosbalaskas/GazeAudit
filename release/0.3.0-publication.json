@@ -1,0 +1,49 @@
+{
+  "schema": "gazeaudit-publication-manifest-v1",
+  "version": "0.3.0",
+  "tag": "v0.3.0",
+  "tag_object_sha": "189844a45fddd40581455a78199c51683acebf35",
+  "source_commit": "6c80b0048cf78f50bbc792ba74a8640e560e09ec",
+  "source_tree": "3d045414c0074b414e892d9af6409fdd75acee7e",
+  "release_notes": "docs/RELEASE_NOTES_0.3.0.md",
+  "distributions": {
+    "wheel": {
+      "filename": "gazeaudit-0.3.0-py3-none-any.whl",
+      "sha256": "3bdbf026c53b4cbf7ac1ec3c280001ef24d331c77956ec74d0bae26c51feb8b0",
+      "size_bytes": 226730
+    },
+    "sdist": {
+      "filename": "gazeaudit-0.3.0.tar.gz",
+      "sha256": "5e55fdfe1122f92ba9ceb13933dbccefc25b4cf260bf551bcf52c8dba8239c85",
+      "size_bytes": 972467
+    }
+  },
+  "qualification": {
+    "exact_main": {
+      "tests_run_id": 49191752375,
+      "interoperability_run_id": 49191752366,
+      "distribution_run_id": 49191752390,
+      "plot_gallery_run_id": 49191752338,
+      "docs_site_run_id": 49191752451,
+      "pages_run_id": 49191751028
+    },
+    "pre_tag": {
+      "run_id": 49262817832,
+      "artifact_id": 16739740111
+    },
+    "tag_bound": {
+      "run_id": 49265123765,
+      "artifact_id": 16739328615
+    }
+  },
+  "scientific_record": {
+    "gazebase": "incomplete",
+    "korthals": "robust_negative",
+    "pedrotti": "materially_fragile"
+  },
+  "publication_scope": {
+    "github_release": true,
+    "pypi": false,
+    "doi_or_archival_registry": false
+  }
+}
