@@ -1,0 +1,15 @@
+{
+  "schema": "gazeaudit-reviewer-closure-post-outcome-v1",
+  "date": "2026-12-14",
+  "base": "eb3059f64c4ae12922ae3fab8de3c319d1c6e429",
+  "release": "v0.3.0",
+  "status": "exploratory follow-up fixed before new execution; earlier outcome known",
+  "comments": {
+    "3": "Same native source and 12 calibration-block ranges, radial and coordinate-wise IID fixation centroid SE, equal eligible runs then equal blocks then participants; verify independent arithmetic and previous 60 checks.",
+    "14": "Run all 250 proposals with explicit validity rule; 13 admissible fixed-radius specifications; nested exact 8 candidate/4 admissible illustration; separate radii 0.8,1,1.2; no temporal metric; no inference from specification fractions.",
+    "17": "Exact locked Pedrotti cohort; hypothetical pixel SD 0.5/1/2, AR(1) rho 0.9, anisotropic ratio 2:1, two combined missingness scenarios; 20 replicates each; common random numbers within replicate; no error-model calibration claim.",
+    "20": "Replay all 160 frozen missingness replicate estimates, full precision comparison, no claim of equivalence based on shared recovery counts.",
+    "21": "Separate detector diagnosis; no historical gate or source alteration."
+  },
+  "privacy": "Aggregate outputs only. Do not publish participant or raw sample data."
+}

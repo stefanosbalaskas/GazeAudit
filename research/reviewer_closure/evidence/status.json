@@ -1,0 +1,43 @@
+{
+  "schema": "gazeaudit-reviewer-closure-status-v1",
+  "date": "2026-12-14",
+  "release": "0.3.0",
+  "frozen_classifications_unchanged": true,
+  "comments": {
+    "3": {
+      "status": "empirical_execution_running",
+      "run": 49387278647
+    },
+    "14": {
+      "status": "empirical_execution_running",
+      "run": 49387278647
+    },
+    "17": {
+      "status": "empirical_execution_running",
+      "run": 49387278505
+    },
+    "20": {
+      "status": "empirical_execution_running",
+      "run": 49387278505
+    },
+    "21": {
+      "status": "synthetic_failure_reproduced_empirical_pending",
+      "run": 49387942624,
+      "synthetic_job": 152003992162,
+      "artifact": 16805783918,
+      "artifact_sha256": "bb4133868483a8888b7bc1833dd111eda19d8553a6323c1d068ed6248084005b",
+      "independent_zip_crc_and_sha256": "pass",
+      "backend_adapter_agreement": "12/12",
+      "initial_reporting_failure": {
+        "run": 49387627783,
+        "job": 152002873002,
+        "reason": "NumPy integer JSON serialization; corrected without changing the scientific procedure"
+      },
+      "empirical_job": 152003992498
+    }
+  },
+  "release_regression_fixture_check": {
+    "tests_passed": 58,
+    "scope": "released quality, spatial error, Pedrotti execution and GazeBase partition/failure tests; local Python 3.13.5, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0; not empirical validation"
+  }
+}

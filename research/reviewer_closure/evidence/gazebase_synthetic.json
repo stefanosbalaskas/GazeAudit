@@ -1,0 +1,250 @@
+{
+  "scope": "Synthetic mechanism probes, not historical failure proof.",
+  "versions": {
+    "pymovements": "0.28.0",
+    "peyes": "0.2.2",
+    "gazeaudit": "0.3.0"
+  },
+  "rows": [
+    {
+      "case": "finite",
+      "algorithm": "nh",
+      "original_result": "success",
+      "original_label_count": 2000,
+      "original_exception_message": null,
+      "direct_backend_result": "success",
+      "direct_backend_exception_message": null,
+      "segment_counts": {
+        "finite_rows": 2000,
+        "eligible_rows": 2000,
+        "skipped_short_rows": 0,
+        "attempted_segments": 1,
+        "successful_segments": 1,
+        "failed_segments": 0,
+        "labelled_finite_rows": 1993
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 1
+    },
+    {
+      "case": "finite",
+      "algorithm": "remodnav",
+      "original_result": "success",
+      "original_label_count": 2000,
+      "original_exception_message": null,
+      "direct_backend_result": "success",
+      "direct_backend_exception_message": null,
+      "segment_counts": {
+        "finite_rows": 2000,
+        "eligible_rows": 2000,
+        "skipped_short_rows": 0,
+        "attempted_segments": 1,
+        "successful_segments": 1,
+        "failed_segments": 0,
+        "labelled_finite_rows": 2000
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 2
+    },
+    {
+      "case": "internal_nan",
+      "algorithm": "nh",
+      "original_result": "success",
+      "original_label_count": 2000,
+      "original_exception_message": null,
+      "direct_backend_result": "success",
+      "direct_backend_exception_message": null,
+      "segment_counts": {
+        "finite_rows": 1850,
+        "eligible_rows": 1850,
+        "skipped_short_rows": 0,
+        "attempted_segments": 2,
+        "successful_segments": 2,
+        "failed_segments": 0,
+        "labelled_finite_rows": 1843
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 2
+    },
+    {
+      "case": "internal_nan",
+      "algorithm": "remodnav",
+      "original_result": "success",
+      "original_label_count": 2000,
+      "original_exception_message": null,
+      "direct_backend_result": "success",
+      "direct_backend_exception_message": null,
+      "segment_counts": {
+        "finite_rows": 1850,
+        "eligible_rows": 1850,
+        "skipped_short_rows": 0,
+        "attempted_segments": 2,
+        "successful_segments": 2,
+        "failed_segments": 0,
+        "labelled_finite_rows": 1850
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 3
+    },
+    {
+      "case": "leading_nan",
+      "algorithm": "nh",
+      "original_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "original_label_count": 0,
+      "original_exception_message": "array must not contain infs or NaNs",
+      "direct_backend_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "direct_backend_exception_message": "array must not contain infs or NaNs",
+      "segment_counts": {
+        "finite_rows": 1900,
+        "eligible_rows": 1900,
+        "skipped_short_rows": 0,
+        "attempted_segments": 1,
+        "successful_segments": 1,
+        "failed_segments": 0,
+        "labelled_finite_rows": 1891
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 1
+    },
+    {
+      "case": "leading_nan",
+      "algorithm": "remodnav",
+      "original_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "original_label_count": 0,
+      "original_exception_message": "array must not contain infs or NaNs",
+      "direct_backend_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "direct_backend_exception_message": "array must not contain infs or NaNs",
+      "segment_counts": {
+        "finite_rows": 1900,
+        "eligible_rows": 1900,
+        "skipped_short_rows": 0,
+        "attempted_segments": 1,
+        "successful_segments": 1,
+        "failed_segments": 0,
+        "labelled_finite_rows": 1900
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 2
+    },
+    {
+      "case": "trailing_nan",
+      "algorithm": "nh",
+      "original_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "original_label_count": 0,
+      "original_exception_message": "array must not contain infs or NaNs",
+      "direct_backend_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "direct_backend_exception_message": "array must not contain infs or NaNs",
+      "segment_counts": {
+        "finite_rows": 1900,
+        "eligible_rows": 1900,
+        "skipped_short_rows": 0,
+        "attempted_segments": 1,
+        "successful_segments": 1,
+        "failed_segments": 0,
+        "labelled_finite_rows": 1893
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 1
+    },
+    {
+      "case": "trailing_nan",
+      "algorithm": "remodnav",
+      "original_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "original_label_count": 0,
+      "original_exception_message": "array must not contain infs or NaNs",
+      "direct_backend_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "direct_backend_exception_message": "array must not contain infs or NaNs",
+      "segment_counts": {
+        "finite_rows": 1900,
+        "eligible_rows": 1900,
+        "skipped_short_rows": 0,
+        "attempted_segments": 1,
+        "successful_segments": 1,
+        "failed_segments": 0,
+        "labelled_finite_rows": 1900
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 2
+    },
+    {
+      "case": "multiple_gaps",
+      "algorithm": "nh",
+      "original_result": "success",
+      "original_label_count": 2000,
+      "original_exception_message": null,
+      "direct_backend_result": "success",
+      "direct_backend_exception_message": null,
+      "segment_counts": {
+        "finite_rows": 1650,
+        "eligible_rows": 1650,
+        "skipped_short_rows": 0,
+        "attempted_segments": 4,
+        "successful_segments": 4,
+        "failed_segments": 0,
+        "labelled_finite_rows": 1643
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 4
+    },
+    {
+      "case": "multiple_gaps",
+      "algorithm": "remodnav",
+      "original_result": "success",
+      "original_label_count": 2000,
+      "original_exception_message": null,
+      "direct_backend_result": "success",
+      "direct_backend_exception_message": null,
+      "segment_counts": {
+        "finite_rows": 1650,
+        "eligible_rows": 1650,
+        "skipped_short_rows": 0,
+        "attempted_segments": 4,
+        "successful_segments": 4,
+        "failed_segments": 0,
+        "labelled_finite_rows": 1650
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 2
+    },
+    {
+      "case": "short_finite_runs",
+      "algorithm": "nh",
+      "original_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "original_label_count": 0,
+      "original_exception_message": "array must not contain infs or NaNs",
+      "direct_backend_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "direct_backend_exception_message": "array must not contain infs or NaNs",
+      "segment_counts": {
+        "finite_rows": 1200,
+        "eligible_rows": 0,
+        "skipped_short_rows": 1200,
+        "attempted_segments": 0,
+        "successful_segments": 0,
+        "failed_segments": 0,
+        "labelled_finite_rows": 0
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 0
+    },
+    {
+      "case": "short_finite_runs",
+      "algorithm": "remodnav",
+      "original_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "original_label_count": 0,
+      "original_exception_message": "array must not contain infs or NaNs",
+      "direct_backend_result": "ValueError|nonfinite|_function_base_impl.py|asarray_chkfinite",
+      "direct_backend_exception_message": "array must not contain infs or NaNs",
+      "segment_counts": {
+        "finite_rows": 1200,
+        "eligible_rows": 0,
+        "skipped_short_rows": 1200,
+        "attempted_segments": 0,
+        "successful_segments": 0,
+        "failed_segments": 0,
+        "labelled_finite_rows": 0
+      },
+      "segment_failures": {},
+      "segment_fixation_events": 0
+    }
+  ]
+}

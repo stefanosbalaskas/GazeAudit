@@ -1,0 +1,11 @@
+{
+  "schema": "gazeaudit-gazebase-reviewer21-post-outcome-v1",
+  "date": "2026-12-14",
+  "base": "eb3059f64c4ae12922ae3fab8de3c319d1c6e429",
+  "release": "v0.3.0",
+  "frozen_protocol": "3f64122f62cbc9762b0bd0e0b95c7fef6ff40c4700215ee4b90f005af77003b1",
+  "historical_result": "incomplete unchanged",
+  "original": "same pEYES 0.2.2, pymovements 0.28.0, geometry and 40ms minimum, per-stream execution capturing failures instead of whole-detector abort",
+  "exploratory": "fresh detector per contiguous finite run >=40 scheduled samples, split at nonfinite and gaps >1.5ms, no interpolation, skipped/failed rows undefined; require no failed eligible segments for finite stream summary; report finite-pair coverage, retained-label fraction and error counts; no seven-detector robustness classification",
+  "privacy": "aggregate only"
+}
