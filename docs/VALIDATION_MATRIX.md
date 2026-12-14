@@ -122,3 +122,6 @@ These three outcomes intentionally cover different scientific states:
 
 This is the scientific-MVP validation claim. GazeAudit is not validated merely because
 it produces a preferred or statistically significant result.
+
+
+**Proposed correction (14 December 2026; local candidate only).** The frozen Korthals cohort contains 10 participants, 110 source files and 914 retained trials (457 matched cells), not the conflicting 15/112/999 description in the historical result record. A new locked-source replay reproduced its numerical endpoints. The original execution artifact is no longer available. See [correction notice](KORTHALS_REPORTING_CORRECTION_20261214.md). The historical machine-readable record remains unchanged.

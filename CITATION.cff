@@ -5,8 +5,7 @@ type: software
 authors:
   - family-names: Balaskas
     given-names: Stefanos
-version: "0.2.0"
-date-released: "2026-09-21"
+version: "0.3.0.dev1"
 repository-code: "https://github.com/stefanosbalaskas/GazeAudit"
 url: "https://github.com/stefanosbalaskas/GazeAudit"
 license: MIT

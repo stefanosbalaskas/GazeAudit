@@ -1,0 +1,7 @@
+scenario,method,n,coverage,mean_width,coverage_mcse
+gaussian_estimated_calibration,matched_joint_perturbation,240,0.4083333333333333,0.30000260416666663,0.03172782836237918
+gaussian_estimated_calibration,gaussian_latent_comparator,240,0.9291666666666667,0.26004861111111105,0.0165599884538786
+contaminated_error,matched_joint_perturbation,240,0.4875,0.3192317708333332,0.032264773747850764
+contaminated_error,gaussian_latent_comparator,240,0.9583333333333334,0.2676987847222222,0.012898733070143543
+mixture_latent,matched_joint_perturbation,240,0.6041666666666666,0.2871180555555554,0.03156668243282488
+mixture_latent,gaussian_latent_comparator,240,0.9291666666666667,0.33642795138888876,0.0165599884538786

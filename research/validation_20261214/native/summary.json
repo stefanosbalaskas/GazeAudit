@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "source_lock_pass": true,
+  "source_manifest_fingerprint": "04dd531fb5e0eaa8aa77cb3743d7dadfd4c218895f7edf8186cc3ff9362b7541",
+  "participants": 10,
+  "blocks": 12,
+  "reference_comparisons": {
+    "vendor_mean_error": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.0
+    },
+    "vendor_max_error": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.0
+    },
+    "published_loss": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.004804586338211347
+    },
+    "published_precision": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.004667379462678409
+    },
+    "centroid_precision_oracle": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.0
+    }
+  },
+  "reference_comparisons_passed": 60,
+  "reference_comparisons_total": 60,
+  "native_precision_complete": true,
+  "participant_error_counts": {},
+  "quality_error_counts": {},
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "execution_commit": "e08d76dc6148994d86b08a239cbca60660e90699",
+  "run_id": "49186284033",
+  "scope": "Published validation-block ranges; native received-sample loss; reconstructed classified fixation runs, not ground truth or the exact AOI subset. Vendor summary accuracy, not direct target-sample accuracy. Expected-sample loss unavailable."
+}

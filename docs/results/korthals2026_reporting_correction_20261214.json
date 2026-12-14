@@ -1,0 +1,99 @@
+{
+  "schema": "gazeaudit-stage1-reproduction-correction-proposal-v1",
+  "status": "proposed_correction_pending_author_review",
+  "historical_report_git_blob": "f8986d06af803b37047fa82374b00b622dd073c0",
+  "historical_source_lock_git_blob": "0ca409c3eed5caf76efd6c54b44e690590f2541d",
+  "reproduction_date": "2026-12-13",
+  "reproduction_zip_sha256": "cb3f19940c3665b92b2bd05073f18da436b75cc64dc064993ea4d5f0e970cb34",
+  "reproduction_execution_commit": "3312423cb43b1d9da3877914455dd471aba81174",
+  "reproduction_execution_fingerprint": "feff20223210d361a52753cfa483c5379443ace27ca5fb6f83e055663e88c465",
+  "source_manifest_fingerprint": "04dd531fb5e0eaa8aa77cb3743d7dadfd4c218895f7edf8186cc3ff9362b7541",
+  "source_readiness_original": {
+    "participant_count": 15,
+    "source_file_count": 112,
+    "prepared_row_count": 448336,
+    "retained_trial_count": 999,
+    "zero_finite_scheduled_trial_count": 1,
+    "zero_finite_scheduled_trials": [
+      {
+        "participant_id": "5c363694",
+        "trial_number": 59
+      }
+    ],
+    "sampling_incomplete_matched_cell_count": 1,
+    "sampling_incomplete_matched_cells": [
+      {
+        "participant_id": "5c363694",
+        "repetition": 1,
+        "target_speed": 16.0,
+        "target_trajectory": "west",
+        "trial_numbers": [
+          59,
+          68
+        ]
+      }
+    ],
+    "missingness_policy": "drop_entire_zero-finite_matched_cell_without_replacement"
+  },
+  "source_readiness_verified": {
+    "participant_count": 10,
+    "source_file_count": 110,
+    "prepared_row_count": 448336,
+    "retained_trial_count": 914,
+    "zero_finite_scheduled_trial_count": 1,
+    "zero_finite_scheduled_trials": [
+      {
+        "participant_id": "88878fe6",
+        "trial_number": 27
+      }
+    ],
+    "sampling_incomplete_matched_cell_count": 1,
+    "sampling_incomplete_matched_cells": [
+      {
+        "participant_id": "88878fe6",
+        "repetition": 1,
+        "target_speed": 3.0,
+        "target_trajectory": "northeast",
+        "trial_numbers": [
+          27,
+          34
+        ]
+      }
+    ],
+    "missingness_policy": "drop_entire_zero-finite_matched_cell_without_replacement"
+  },
+  "validation_groups": 12,
+  "matched_cells": 457,
+  "historical_numerical_results": {
+    "classification": "robust_negative",
+    "n_observations": 448336,
+    "n_draws": 2000,
+    "hard_effect": -0.09864087564504398,
+    "expected_membership_effect": -0.07400756743578296,
+    "monte_carlo_mean": -0.0740075674357833,
+    "monte_carlo_median": -0.07397267112249165,
+    "monte_carlo_sd": 0.0013013516924452913,
+    "measurement_model_interval": [
+      -0.07652491273093086,
+      -0.07146159624178107
+    ],
+    "probability_below_reference": 1.0,
+    "probability_above_reference": 0.0,
+    "probability_equal_reference": 0.0
+  },
+  "independently_recomputed_results": {
+    "hard_effect": -0.0986408756450439,
+    "expected_membership_effect": -0.07400756743578286,
+    "monte_carlo_mean": -0.07400756743578284,
+    "monte_carlo_median": -0.0739726711224912,
+    "monte_carlo_sd": 0.0013013516924452978,
+    "interval_lower": -0.07652491273093046,
+    "interval_upper": -0.07146159624178057,
+    "probability_below_reference": 1.0,
+    "probability_above_reference": 0.0,
+    "probability_equal_reference": 0.0
+  },
+  "independent_analytical_expected_effect": -0.07400691663684386,
+  "maximum_absolute_historical_difference": 4.996003610813204e-16,
+  "qualification": "New reproduction, not reconstruction of expired historical archive. Evidence supports correction of source metadata while retaining the numerical effects to reported precision. Author review required; no public changes made."
+}

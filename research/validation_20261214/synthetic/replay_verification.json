@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "synthetic_datasets": 2640,
+  "table_checks": [
+    {
+      "table": "point_results.csv",
+      "rows": 56,
+      "values": 504,
+      "max_absolute_difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "table": "interval_results.csv",
+      "rows": 32,
+      "values": 128,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "table": "stress_point_results.csv",
+      "rows": 18,
+      "values": 54,
+      "max_absolute_difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "table": "stress_interval_results.csv",
+      "rows": 6,
+      "values": 18,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    }
+  ]
+}

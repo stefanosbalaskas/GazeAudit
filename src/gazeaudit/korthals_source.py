@@ -82,7 +82,12 @@ def build_korthals_source_manifest(data_root: str | Path = "data") -> dict[str, 
     participant_ids = discover_korthals_participants(root)
     files: list[dict[str, Any]] = []
     for source_dir in (raw_root, clean_root):
-        for path in sorted(candidate for candidate in source_dir.rglob("*") if candidate.is_file()):
+        # POSIX lexical ordering is part of the frozen historical manifest contract.
+        # Path comparisons on Windows are case-insensitive; do not sort Path objects.
+        for path in sorted(
+            (candidate for candidate in source_dir.rglob("*") if candidate.is_file()),
+            key=lambda candidate: candidate.relative_to(root).as_posix(),
+        ):
             files.append(
                 {
                     "path": path.relative_to(root).as_posix(),
