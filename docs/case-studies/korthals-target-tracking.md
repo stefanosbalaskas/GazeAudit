@@ -65,3 +65,6 @@ Hard AOI membership can hide boundary uncertainty even when the final sign is st
 ## Authoritative source
 
 This page is an explanatory view. The frozen authority is the [Korthals protocol-v2 result]({{ '/docs/results/korthals2026_target_tracking_aoi_v2.html' | relative_url }}) and the [validation matrix]({{ '/docs/VALIDATION_MATRIX.html' | relative_url }}).
+
+
+**Proposed correction (14 December 2026; local candidate only).** The frozen Korthals cohort contains 10 participants, 110 source files and 914 retained trials (457 matched cells), not the conflicting 15/112/999 description in the historical result record. A new locked-source replay reproduced its numerical endpoints. The original execution artifact is no longer available. See [correction notice](../KORTHALS_REPORTING_CORRECTION_20261214.md). The historical machine-readable record remains unchanged.

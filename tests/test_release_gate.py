@@ -18,28 +18,16 @@ def _run_gate(*args: str) -> subprocess.CompletedProcess[str]:
     )
 
 
-def test_current_stable_metadata_is_release_eligible() -> None:
-    result = _run_gate(
-        "--expected-version",
-        "0.2.0",
-        "--require-stable",
-        "--require-changelog-entry",
-    )
+def test_current_dev_metadata_is_eligible_for_nonpublishing_qualification() -> None:
+    result = _run_gate("--expected-version", "0.3.0.dev1", "--require-changelog-entry")
     assert result.returncode == 0, result.stderr
-    assert "eligible metadata for 0.2.0" in result.stdout
+    assert "eligible metadata for 0.3.0.dev1" in result.stdout
 
 
-def test_current_stable_metadata_matches_v010_tag_contract() -> None:
-    result = _run_gate(
-        "--expected-version",
-        "0.2.0",
-        "--tag",
-        "v0.2.0",
-        "--require-stable",
-        "--require-changelog-entry",
-    )
-    assert result.returncode == 0, result.stderr
-    assert "eligible metadata for 0.2.0" in result.stdout
+def test_current_dev_metadata_is_not_stable_release_eligible() -> None:
+    result = _run_gate("--expected-version", "0.3.0.dev1", "--tag", "v0.3.0.dev1", "--require-stable", "--require-changelog-entry")
+    assert result.returncode != 0
+    assert "not a stable X.Y.Z release" in result.stderr
 
 
 def test_stable_release_fixture_passes_exact_version_tag_and_changelog_gate(

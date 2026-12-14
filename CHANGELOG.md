@@ -7,7 +7,12 @@ state containing this entry is not, by itself, evidence that `v0.1.0` has been t
 that a GitHub Release, PyPI distribution, DOI, or archival deposit exists. Those are
 separate publication actions performed only after the release-candidate gate succeeds.
 
-## Unreleased
+## 0.3.0.dev1 — development candidate, unpublished
+
+- Add separately imported measurement-quality, spatial-error and linear AOI sensitivity modules; use `.[spatial]` for SciPy-dependent functionality.
+- Normalize Korthals inventory ordering to the original POSIX lexical path order on all platforms; never change file bytes or the source lock.
+- Correct the runtime version to agree with distribution metadata. Preserve the historical published results and attach a dated correction notice for the Korthals reporting discrepancy.
+- This candidate is not a new official release; native quality and cross-version/live interoperability gates remain open.
 
 ### Documentation and website
 

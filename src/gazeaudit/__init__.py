@@ -412,4 +412,4 @@ __all__ = [
     "plot_trial_readiness",
 ]
 
-__version__ = "0.1.0.dev20"
+__version__ = "0.3.0.dev1"

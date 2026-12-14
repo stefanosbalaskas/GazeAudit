@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gazeaudit"
-version = "0.2.0"
+version = "0.3.0.dev1"
 description = "Measurement uncertainty and inferential robustness for eye-tracking research"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -39,12 +39,15 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+spatial = ["scipy>=1.10"]
 test = [
+  "scipy>=1.10",
   "pytest>=8",
   "pytest-cov>=5",
   "matplotlib>=3.8"
 ]
 dev = [
+  "scipy>=1.10",
   "pytest>=8",
   "pytest-cov>=5",
   "ruff>=0.6"

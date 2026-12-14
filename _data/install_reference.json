@@ -1,7 +1,7 @@
 {
   "schema": "gazeaudit-install-reference-v1",
   "name": "gazeaudit",
-  "version": "0.2.0",
+  "version": "0.3.0.dev1",
   "requires_python": ">=3.10",
   "tested_python_versions": [
     "3.10",
@@ -15,12 +15,17 @@
     "pandas>=2.0"
   ],
   "extras": {
+    "spatial": [
+      "scipy>=1.10"
+    ],
     "test": [
+      "scipy>=1.10",
       "pytest>=8",
       "pytest-cov>=5",
       "matplotlib>=3.8"
     ],
     "dev": [
+      "scipy>=1.10",
       "pytest>=8",
       "pytest-cov>=5",
       "ruff>=0.6"

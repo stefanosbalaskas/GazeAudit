@@ -1,5 +1,7 @@
 # GazeAudit release qualification
 
+**Local development candidate 0.3.0.dev1 — unpublished.** The stable gate must reject this version. The 0.2.0 instructions below are historical. The new candidate must undergo separate canonical builds, CI and author approval before release.
+
 GazeAudit now carries **stable `0.2.0` candidate metadata** in the release-preparation
 branch. That metadata does not, by itself, mean that `v0.2.0` has been tagged or that a
 GitHub Release, PyPI upload, DOI, or archival publication exists. Formal release status

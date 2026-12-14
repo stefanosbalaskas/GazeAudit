@@ -1,5 +1,7 @@
 # GazeAudit
 
+**Unpublished development candidate 0.3.0.dev1.** The public release remains 0.2.0. See [development usage](docs/GAZEAUDIT_SPATIAL_DEVELOPMENT.md) for the new APIs and limitations.
+
 **Measurement uncertainty and inferential robustness for eye-tracking research.**
 
 [Documentation](https://stefanosbalaskas.github.io/GazeAudit/) · [Documentation compass](https://stefanosbalaskas.github.io/GazeAudit/docs/documentation-map/) · [Data contract](https://stefanosbalaskas.github.io/GazeAudit/docs/data-contract/) · [Install](https://stefanosbalaskas.github.io/GazeAudit/docs/install/) · [Getting started](https://stefanosbalaskas.github.io/GazeAudit/docs/getting-started/) · [Examples](https://stefanosbalaskas.github.io/GazeAudit/docs/examples/) · [Workflows](https://stefanosbalaskas.github.io/GazeAudit/docs/workflows/) · [Case studies](https://stefanosbalaskas.github.io/GazeAudit/docs/case-studies/) · [PyPI](https://pypi.org/project/gazeaudit/0.2.0/) · [Release provenance](https://github.com/stefanosbalaskas/GazeAudit/blob/main/release/0.2.0-external-publication-verification.json)

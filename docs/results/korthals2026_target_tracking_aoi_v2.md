@@ -89,3 +89,6 @@ This result establishes the permanent post-outcome boundary for the Korthals cas
 Permitted follow-up is limited to independent artifact verification, deterministic reproducibility checking without selecting among outcomes, archival/provenance work, publication reporting, and non-scientific infrastructure maintenance.
 
 The machine-readable companion record is `docs/results/korthals2026_target_tracking_aoi_v2.json`.
+
+
+**Proposed correction (14 December 2026; local candidate only).** The frozen Korthals cohort contains 10 participants, 110 source files and 914 retained trials (457 matched cells), not the conflicting 15/112/999 description in the historical result record. A new locked-source replay reproduced its numerical endpoints. The original execution artifact is no longer available. See [correction notice](../KORTHALS_REPORTING_CORRECTION_20261214.md). The historical machine-readable record remains unchanged.

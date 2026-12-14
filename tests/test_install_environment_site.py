@@ -50,6 +50,7 @@ def test_generated_install_metadata_covers_all_extras_and_scripts() -> None:
 
     assert set(extras) == {
         "test",
+        "spatial",
         "dev",
         "plot",
         "pymovements",
