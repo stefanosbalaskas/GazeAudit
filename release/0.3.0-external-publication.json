@@ -5,11 +5,11 @@
   "source_commit": "6c80b0048cf78f50bbc792ba74a8640e560e09ec",
   "source_tree": "3d045414c0074b414e892d9af6409fdd75acee7e",
   "github_release": {
-    "status": "pending_verified_publication",
-    "release_id": null,
-    "publication_run_id": null,
-    "payload_artifact_id": null,
-    "payload_archive_digest": null
+    "url": "https://github.com/stefanosbalaskas/GazeAudit/releases/tag/v0.3.0",
+    "release_id": 481487478,
+    "publication_run_id": 49269081676,
+    "payload_artifact_id": 16740089500,
+    "payload_archive_digest": "sha256:08c085740c2e97e46251c32a5b3dd8ebab71181ad3fd1e97a4cef1962afa5c53"
   },
   "payload": {
     "wheel": {
