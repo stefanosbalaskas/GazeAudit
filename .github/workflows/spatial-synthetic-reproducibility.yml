@@ -1,0 +1,39 @@
+name: spatial-synthetic-reproducibility
+on:
+  push:
+    branches: ['validation/spatial-reproducibility-20261214']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/validation/spatial-reproducibility-20261214'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python -m pip install -r research/spatial_error/requirements.txt && python -m pip install -e '.[spatial]'
+      - name: Replay frozen development simulations
+        run: python research/spatial_error/replay_candidate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spatial-synthetic-replay-${{ github.sha }}
+          path: |
+            research/spatial_error/point_results.csv
+            research/spatial_error/interval_results.csv
+            research/spatial_error/stress_point_results.csv
+            research/spatial_error/stress_interval_results.csv
+            research/spatial_error/replicate_results.csv.gz
+            research/spatial_error/stress_replicates.csv.gz
+            research/spatial_error/replay_verification.json
+          if-no-files-found: warn
+          retention-days: 90
