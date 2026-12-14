@@ -53,7 +53,21 @@
     }
   },
   "zenodo": {
-    "status": "not_published_in_this_tranche"
+    "status": "published_dashboard_reported",
+    "record_id": 22883115,
+    "record_url": "https://zenodo.org/records/22883115",
+    "version_doi": "10.5281/zenodo.22883115",
+    "concept_doi": null,
+    "reported_date": "2026-12-14",
+    "reported_by": "repository owner, Zenodo GitHub integration dashboard",
+    "publication_route": "github_integration",
+    "github_tag": "v0.2.0",
+    "public_metadata_verification": "pending",
+    "archive_content_verification": "pending",
+    "verification_run_id": 49274266047,
+    "previous_verification_record": {
+      "status": "not_published_in_this_tranche"
+    }
   },
   "scientific_record": {
     "gazebase": "incomplete",

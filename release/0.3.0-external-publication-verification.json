@@ -71,18 +71,32 @@
     }
   },
   "zenodo": {
-    "status": "pending_external_deposit",
-    "existing_record_id": 22757340,
-    "existing_concept_doi": "10.5281/zenodo.22757339",
-    "version_doi": null,
-    "resource_type": "software",
-    "file": {
-      "filename": "gazeaudit-0.3.0.tar.gz",
-      "sha256": "5e55fdfe1122f92ba9ceb13933dbccefc25b4cf260bf551bcf52c8dba8239c85",
-      "size_bytes": 972467,
-      "md5": "23fd4e8e6b5ab2de0efa8e4dda41c7ea"
-    },
-    "redistribution_rights": "owner_confirmation_required"
+    "status": "published_dashboard_reported",
+    "record_id": 25188124,
+    "record_url": "https://zenodo.org/records/25188124",
+    "version_doi": "10.5281/zenodo.25188124",
+    "concept_doi": null,
+    "reported_date": "2026-12-14",
+    "reported_by": "repository owner, Zenodo GitHub integration dashboard",
+    "publication_route": "github_integration",
+    "github_tag": "v0.3.0",
+    "public_metadata_verification": "pending",
+    "archive_content_verification": "pending",
+    "verification_run_id": 49274266047,
+    "previous_verification_record": {
+      "status": "pending_external_deposit",
+      "existing_record_id": 22757340,
+      "existing_concept_doi": "10.5281/zenodo.22757339",
+      "version_doi": null,
+      "resource_type": "software",
+      "file": {
+        "filename": "gazeaudit-0.3.0.tar.gz",
+        "sha256": "5e55fdfe1122f92ba9ceb13933dbccefc25b4cf260bf551bcf52c8dba8239c85",
+        "size_bytes": 972467,
+        "md5": "23fd4e8e6b5ab2de0efa8e4dda41c7ea"
+      },
+      "redistribution_rights": "owner_confirmation_required"
+    }
   },
   "scientific_record": {
     "gazebase": "incomplete",
