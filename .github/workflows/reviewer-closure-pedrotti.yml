@@ -1,0 +1,90 @@
+name: reviewer-closure-pedrotti
+on:
+  push:
+    branches: ['validation/reviewer-closure-20261214']
+permissions:
+  contents: read
+jobs:
+  pedrotti:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Install frozen stack
+        run: |
+          python -m pip install 'numpy==2.5.3' 'pandas==2.3.3' 'scipy==1.18.1'
+          python -m pip install -e .
+          python -c "import platform,numpy,pandas,scipy; assert (platform.python_version(),numpy.__version__,pandas.__version__,scipy.__version__)==('3.12.14','2.5.3','2.3.3','1.18.1')"
+      - name: Download exact checksum-locked Zenodo source
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from gazeaudit.pedrotti_fetch import fetch_pedrotti_zenodo_source
+          from gazeaudit.pedrotti_prefetch import prefetch_pedrotti_source_bytes
+
+          prefetch = prefetch_pedrotti_source_bytes(
+              "pedrotti-source",
+              max_attempts=6,
+              initial_backoff_seconds=15.0,
+              timeout_seconds=180.0,
+          )
+          print(
+              "checksum-locked redundant byte prefetch: "
+              f"files={prefetch['file_count']} "
+              f"request_attempts={prefetch['request_attempts']} "
+              f"retained={prefetch['retained_verified_files']} "
+              f"removed_mismatches={prefetch['removed_mismatched_files']}"
+          )
+          summary = fetch_pedrotti_zenodo_source(
+              "pedrotti-source",
+              max_attempts=6,
+              initial_backoff_seconds=15.0,
+              timeout_seconds=180.0,
+              metadata_max_attempts=2,
+              metadata_timeout_seconds=30.0,
+          )
+          print(
+              "verified endpoint-blind Zenodo transfer: "
+              f"files={summary['file_count']} "
+              f"metadata_source={summary['metadata_source']} "
+              f"retained={summary['retained_verified_files']} "
+              f"removed_mismatches={summary['removed_mismatched_files']}"
+          )
+          PY
+
+      - name: Verify locked endpoint-blind intake before scientific execution
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from gazeaudit.pedrotti_source import inspect_pedrotti_source
+          from gazeaudit.pedrotti_source_lock import (
+              verify_pedrotti_locked_intake,
+              verify_pedrotti_source_lock,
+          )
+
+          verify_pedrotti_source_lock()
+          intake = inspect_pedrotti_source("pedrotti-source")
+          verify_pedrotti_locked_intake(intake)
+          print("Pedrotti endpoint-blind source lock: verified")
+          PY
+
+      - name: Execute fixed cohort missingness replay and exploratory spatial perturbations
+        run: python research/reviewer_closure/pedrotti_spatial.py
+      - name: Upload aggregate scientific evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reviewer-pedrotti-${{ github.sha }}
+          path: ${{ runner.temp }}/pedrotti-public/
+          if-no-files-found: warn
+          retention-days: 90
