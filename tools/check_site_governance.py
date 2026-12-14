@@ -10,7 +10,7 @@ INIT = ROOT / "src" / "gazeaudit" / "__init__.py"
 API_MAP = ROOT / "docs" / "reference" / "api-map.md"
 CORE_API_INVENTORY = ROOT / "docs" / "reference" / "core-api-inventory.md"
 PROVENANCE_PAGE = ROOT / "docs" / "reference" / "site-provenance.md"
-PUBLICATION_PAGE = ROOT / "docs" / "EXTERNAL_PUBLICATION_0.2.0.md"
+PUBLICATION_PAGE = ROOT / "docs" / "EXTERNAL_PUBLICATION_0.3.0.md"
 LAYOUT = ROOT / "_layouts" / "default.html"
 SEARCH_INDEX = ROOT / "assets" / "search-index.json"
 ROBOTS = ROOT / "robots.txt"
@@ -121,7 +121,7 @@ def check_search_coverage() -> None:
         "/docs/guides/sensitivity-analysis-design/",
         "/docs/examples/sensitivity-protocol/",
         "/docs/workflows/sensitivity-audit/",
-        "/docs/EXTERNAL_PUBLICATION_0.2.0.html",
+        "/docs/EXTERNAL_PUBLICATION_0.3.0.html",
     }
     missing_nav = sorted(required_navigation - nav_urls)
     if missing_nav:
@@ -169,7 +169,7 @@ def check_site_contract() -> None:
     sitemap = SITEMAP.read_text(encoding="utf-8")
 
     required_config = (
-        'release_version: "0.2.0"',
+        'release_version: "0.3.0"',
         "docs_channel: development",
     )
     missing = [token for token in required_config if token not in config]
@@ -192,8 +192,8 @@ def check_site_contract() -> None:
         "data-primary-nav",
         "data-mobile-primary-nav",
         "/docs/reference/site-provenance/",
-        "/docs/EXTERNAL_PUBLICATION_0.2.0.html",
-        "pypi.org/project/gazeaudit/0.2.0/",
+        "/docs/EXTERNAL_PUBLICATION_0.3.0.html",
+        "pypi.org/project/gazeaudit/0.3.0/",
         "page.page_type == 'plot-gallery'",
     )
     missing = [token for token in required_layout if token not in layout]
@@ -201,7 +201,7 @@ def check_site_contract() -> None:
         raise SystemExit("site governance: layout contract missing: " + ", ".join(missing))
 
     required_provenance = (
-        "v0.2.0",
+        "v0.3.0",
         "site.github.build_revision",
         "10.5281/zenodo.22757340",
         "incomplete",
@@ -213,14 +213,14 @@ def check_site_contract() -> None:
         raise SystemExit("site governance: provenance page missing: " + ", ".join(missing))
     required_publication = (
         "published and verified",
-        "not_published_in_this_tranche",
-        "gazeaudit-0.2.0-py3-none-any.whl",
+        "pending_external_deposit",
+        "gazeaudit-0.3.0-py3-none-any.whl",
         "10.5281/zenodo.22757340",
     )
     missing = [token for token in required_publication if token not in publication]
     if missing:
         raise SystemExit(
-            "site governance: v0.2.0 publication record missing: " + ", ".join(missing)
+            "site governance: v0.3.0 publication record missing: " + ", ".join(missing)
         )
     if "Sitemap:" not in robots or "/sitemap.xml" not in robots:
         raise SystemExit("site governance: robots.txt does not advertise sitemap")

@@ -1,23 +1,23 @@
 # Citation, reporting, and reuse guidance
 
-GazeAudit **v0.2.0 is a published software release**. Its GitHub Release and PyPI payload are externally verified, including exact wheel/source-distribution hashes and a clean public-PyPI installation check. The v0.2.0 publication tranche did not include a Zenodo deposit.
+GazeAudit **v0.3.0 is a published software release**. Its GitHub Release and public PyPI payload are independently verified. Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13. Zenodo deposition remains pending.
 
-See the [v0.2.0 external publication record](EXTERNAL_PUBLICATION_0.2.0.html) and [documentation provenance](reference/site-provenance/) for the current software/documentation identity boundary.
+See the [v0.3.0 external publication record](EXTERNAL_PUBLICATION_0.3.0.html) and [documentation provenance](reference/site-provenance/) for the current software/documentation identity boundary.
 
 ## Citing the software
 
 Use the metadata in the repository root [`CITATION.cff`](../CITATION.cff) and report the **exact installed version** and, when relevant, the **exact GazeAudit commit** used for the analysis.
 
-For v0.2.0, record at minimum:
+For v0.3.0, record at minimum:
 
 - software: GazeAudit;
-- version: `0.2.0`;
+- version: `0.3.0`;
 - repository: `stefanosbalaskas/GazeAudit`;
 - Python version;
 - exact Git commit when the analysis used development functionality beyond the release;
 - the frozen protocol fingerprint for any controlled validation or case-study analysis.
 
-GazeAudit does not claim a version-specific Zenodo DOI for v0.2.0. The DOI `10.5281/zenodo.22757340` remains specific to the archived **v0.1.0** release.
+GazeAudit does not claim a version-specific Zenodo DOI for v0.3.0. The DOI `10.5281/zenodo.22757340` remains specific to the archived **v0.1.0** release.
 
 Do not infer archival publication from a version string alone. Match any DOI, tag, GitHub Release, PyPI distribution, or archive identifier to the exact software state actually used.
 
@@ -72,4 +72,4 @@ For the package's own scientific-MVP evidence, use the exact identities in the r
 
 The stable-release qualification procedure is documented in [`RELEASE.md`](RELEASE.md). Qualification, GitHub Release publication, PyPI publication, and archival/DOI publication are separate controlled actions.
 
-For v0.2.0, the GitHub Release and PyPI stages are verified. Zenodo remained outside that release tranche.
+For v0.3.0, the GitHub Release and PyPI stages are verified. Zenodo deposition remains pending.

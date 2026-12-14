@@ -10,7 +10,7 @@ GazeAudit documentation is organised around **research tasks**, not only modules
 
 <div class="callout info">
 <strong>Current release</strong>
-The public release is <code>0.2.0</code>. Use the <a href="install/">Install & environment center</a> to create an isolated environment, choose optional extras, verify Python compatibility, and generate the exact install command. The documentation also describes post-release development on <code>main</code>; when reproducibility matters, record the exact version or commit used.
+The public release is <code>0.3.0</code>. Use the <a href="install/">Install & environment center</a> to create an isolated environment, choose optional extras, verify Python compatibility, and generate the exact install command. The documentation also describes post-release development on <code>main</code>; when reproducibility matters, record the exact version or commit used.
 </div>
 
 <div class="callout tip">
@@ -279,8 +279,10 @@ For deeper provenance or publication operations, use the existing authoritative 
 - [Scientific methods](SCIENTIFIC_METHODS.html)
 - [Validation matrix](VALIDATION_MATRIX.html)
 - [Citation and reuse](CITATION_AND_REUSE.html)
-- [Release notes 0.2.0](RELEASE_NOTES_0.2.0.html)
-- [GitHub Release v0.2.0](https://github.com/stefanosbalaskas/GazeAudit/releases/tag/v0.2.0)
+- [Release notes 0.3.0](RELEASE_NOTES_0.3.0.html)
+- [GitHub Release v0.3.0](https://github.com/stefanosbalaskas/GazeAudit/releases/tag/v0.3.0)
+- [External publication record 0.3.0](EXTERNAL_PUBLICATION_0.3.0.html)
+- [Historical publication record 0.2.0](EXTERNAL_PUBLICATION_0.2.0.html)
 - [Archived release notes 0.1.0](RELEASE_NOTES_0.1.0.html)
 - [Archived v0.1.0 external publication record](EXTERNAL_PUBLICATION_0.1.0.html)
 

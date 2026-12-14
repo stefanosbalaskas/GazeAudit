@@ -1,10 +1,10 @@
 # GazeAudit
 
-**Unpublished stable-version candidate 0.3.0.** The public release remains 0.2.0. See [development usage](docs/GAZEAUDIT_SPATIAL_DEVELOPMENT.md) and [hosted evidence](research/validation_20261214/README.md) for the new APIs, validation and limitations. A version number is not evidence of publication.
+**GazeAudit 0.3.0 is published and verified.** See [release notes](docs/RELEASE_NOTES_0.3.0.md), [spatial sensitivity and quality usage](docs/GAZEAUDIT_SPATIAL_DEVELOPMENT.md) and [hosted evidence](research/validation_20261214/README.md). The software retains its Alpha classifier; publication does not certify universal validity. Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13.
 
 **Measurement uncertainty and inferential robustness for eye-tracking research.**
 
-[Documentation](https://stefanosbalaskas.github.io/GazeAudit/) · [Documentation compass](https://stefanosbalaskas.github.io/GazeAudit/docs/documentation-map/) · [Data contract](https://stefanosbalaskas.github.io/GazeAudit/docs/data-contract/) · [Install](https://stefanosbalaskas.github.io/GazeAudit/docs/install/) · [Getting started](https://stefanosbalaskas.github.io/GazeAudit/docs/getting-started/) · [Examples](https://stefanosbalaskas.github.io/GazeAudit/docs/examples/) · [Workflows](https://stefanosbalaskas.github.io/GazeAudit/docs/workflows/) · [Case studies](https://stefanosbalaskas.github.io/GazeAudit/docs/case-studies/) · [PyPI](https://pypi.org/project/gazeaudit/0.2.0/) · [Release provenance](https://github.com/stefanosbalaskas/GazeAudit/blob/main/release/0.2.0-external-publication-verification.json)
+[Documentation](https://stefanosbalaskas.github.io/GazeAudit/) · [Documentation compass](https://stefanosbalaskas.github.io/GazeAudit/docs/documentation-map/) · [Data contract](https://stefanosbalaskas.github.io/GazeAudit/docs/data-contract/) · [Install](https://stefanosbalaskas.github.io/GazeAudit/docs/install/) · [Getting started](https://stefanosbalaskas.github.io/GazeAudit/docs/getting-started/) · [Examples](https://stefanosbalaskas.github.io/GazeAudit/docs/examples/) · [Workflows](https://stefanosbalaskas.github.io/GazeAudit/docs/workflows/) · [Case studies](https://stefanosbalaskas.github.io/GazeAudit/docs/case-studies/) · [PyPI](https://pypi.org/project/gazeaudit/0.3.0/) · [Release provenance](https://github.com/stefanosbalaskas/GazeAudit/blob/main/release/0.3.0-external-publication-verification.json)
 
 GazeAudit is a scientific Python package built around one question:
 
@@ -19,20 +19,20 @@ GazeAudit sits **above** existing parsing, preprocessing, and event-detection ec
 
 ## Install
 
-The current public release is `0.2.0`:
+The current public release is `0.3.0`:
 
 ```bash
-python -m pip install gazeaudit==0.2.0
+python -m pip install gazeaudit==0.3.0
 ```
 
 Optional interoperability extras:
 
 ```bash
-python -m pip install "gazeaudit[pymovements]==0.2.0"
-python -m pip install "gazeaudit[peyes]==0.2.0"  # Python 3.12+
+python -m pip install "gazeaudit[pymovements]==0.3.0"
+python -m pip install "gazeaudit[peyes]==0.3.0"  # Python 3.12+
 ```
 
-The package declares Python `>=3.10`; release `0.2.0` is exercised on Python 3.10–3.13 in the repository test matrix. See the [Install & environment center](https://stefanosbalaskas.github.io/GazeAudit/docs/install/) for generated extras, console scripts, source-checkout commands, and environment verification.
+The package declares Python `>=3.10`; release `0.3.0` is exercised on Python 3.10–3.13 in the repository test matrix. See the [Install & environment center](https://stefanosbalaskas.github.io/GazeAudit/docs/install/) for generated extras, console scripts, source-checkout commands, and environment verification.
 
 ## Documentation
 
@@ -258,9 +258,9 @@ Those additions do **not** retroactively alter the frozen GazeBase (`incomplete`
 
 ## Citation
 
-For analyses using release `0.2.0`, record the exact software version and use the citation metadata in [`CITATION.cff`](CITATION.cff). The verified GitHub Release and PyPI publication record is preserved in [`release/0.2.0-external-publication-verification.json`](release/0.2.0-external-publication-verification.json).
+For analyses using release `0.3.0`, record the exact software version and use the citation metadata in [`CITATION.cff`](CITATION.cff). The verified GitHub Release and PyPI publication record is preserved in [`release/0.3.0-external-publication-verification.json`](release/0.3.0-external-publication-verification.json).
 
-Release `0.2.0` was not deposited to Zenodo in its publication tranche. Analyses that used release `0.1.0` can cite its version-specific Zenodo DOI **[10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340)**. The Zenodo concept DOI **[10.5281/zenodo.22757339](https://doi.org/10.5281/zenodo.22757339)** identifies the archived Zenodo record family; it should not be presented as a version-specific DOI for `0.2.0`.
+A version-specific DOI for `0.3.0` is pending archival deposition and verification. Release `0.2.0` was not deposited to Zenodo in its publication tranche. Analyses that used release `0.1.0` can cite its version-specific Zenodo DOI **[10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340)**. The Zenodo concept DOI **[10.5281/zenodo.22757339](https://doi.org/10.5281/zenodo.22757339)** identifies the archived Zenodo record family; it should not be presented as a version-specific DOI for `0.2.0` or `0.3.0`.
 
 ## License
 

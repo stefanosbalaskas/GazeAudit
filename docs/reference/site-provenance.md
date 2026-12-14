@@ -1,25 +1,25 @@
 ---
 title: Documentation provenance
-description: Distinguish stable GazeAudit v0.2.0 from continuously updated development documentation and identify the exact Pages build revision.
+description: Distinguish stable GazeAudit v0.3.0 from continuously updated development documentation and identify the exact Pages build revision.
 kicker: Reference
 permalink: /docs/reference/site-provenance/
 ---
 
 # Documentation provenance
 
-The public GazeAudit site follows the repository's default branch and therefore can document **post-release development** as well as the stable v0.2.0 package. Scientific validation records that are explicitly frozen remain governed by their protocol/source fingerprints and are not rewritten by documentation updates.
+The public GazeAudit site follows the repository's default branch and therefore can document **post-release development** as well as the stable v0.3.0 package. Scientific validation records that are explicitly frozen remain governed by their protocol/source fingerprints and are not rewritten by documentation updates.
 
 ## Stable software release
 
-- Stable package release: **v0.2.0**
-- GitHub release: [v0.2.0](https://github.com/stefanosbalaskas/GazeAudit/releases/tag/v0.2.0)
-- PyPI: [gazeaudit 0.2.0](https://pypi.org/project/gazeaudit/0.2.0/)
-- External publication verification: [release/0.2.0-external-publication-verification.json](https://github.com/stefanosbalaskas/GazeAudit/blob/main/release/0.2.0-external-publication-verification.json)
+- Stable package release: **v0.3.0**
+- GitHub release: [v0.3.0](https://github.com/stefanosbalaskas/GazeAudit/releases/tag/v0.3.0)
+- PyPI: [gazeaudit 0.3.0](https://pypi.org/project/gazeaudit/0.3.0/)
+- External publication verification: [release/0.3.0-external-publication-verification.json](https://github.com/stefanosbalaskas/GazeAudit/blob/main/release/0.3.0-external-publication-verification.json)
 - Archived v0.1.0 Zenodo DOI: [10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340)
 
-The v0.2.0 publication record verifies the GitHub Release and PyPI Trusted Publishing payload. It explicitly records that Zenodo was **not published in the v0.2.0 release tranche**, so the v0.1.0 DOI must not be presented as a version-specific DOI for v0.2.0.
+The v0.3.0 GitHub Release and PyPI publication are verified. Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13. No version-specific Zenodo DOI has yet been verified for v0.3.0. The v0.1.0 DOI remains specific to that historical release; v0.2.0 was not archived in its release tranche.
 
-When reproducing an analysis, cite and install the release/version actually used rather than assuming that current `main` is equivalent to v0.2.0.
+When reproducing an analysis, cite and install the release/version actually used rather than assuming that current `main` is equivalent to v0.3.0.
 
 ## Current documentation build
 
