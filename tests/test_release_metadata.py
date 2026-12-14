@@ -19,7 +19,7 @@ def test_citation_version_matches_installed_package() -> None:
     assert _quoted_scalar(citation, "version") == version("gazeaudit")
 
 
-def test_release_metadata_is_unpublished_alpha_stable_candidate() -> None:
+def test_release_metadata_is_published_alpha_release() -> None:
     pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
@@ -30,7 +30,7 @@ def test_release_metadata_is_unpublished_alpha_stable_candidate() -> None:
     assert '"Development Status :: 3 - Alpha"' in pyproject
     assert "Development Status :: 2 - Pre-Alpha" not in pyproject
     assert "pre-alpha" not in readme.lower()
-    assert "## 0.3.0 — stable-version candidate, unpublished" in changelog
+    assert "## 0.3.0 — 2026-12-14" in changelog
     assert "## 0.3.0.dev1 — development candidate, unpublished" in changelog
     assert "## 0.2.0 — 2026-09-21" in changelog
     assert "stable `0.2.0` candidate metadata" in release
