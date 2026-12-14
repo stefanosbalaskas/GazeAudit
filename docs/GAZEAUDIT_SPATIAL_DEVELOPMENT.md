@@ -1,6 +1,6 @@
-# Spatial AOI sensitivity and measurement quality (development candidate)
+# Spatial AOI sensitivity and measurement quality (release 0.3.0)
 
-**Unpublished API, 0.3.0 stable-version candidate.** This is an additive interface, not a new official release. Install from the verified candidate source with its `spatial` extra for SciPy-dependent functionality. Published 0.2.0 does not contain these new APIs. The original APIs and scientific protocols remain available.
+**Published in GazeAudit 0.3.0.** Install with `python -m pip install "gazeaudit[spatial]==0.3.0"` for SciPy-dependent functionality. Published 0.2.0 does not contain these new APIs. The original APIs and scientific protocols remain available.
 
 ## Data contract and workflow
 
