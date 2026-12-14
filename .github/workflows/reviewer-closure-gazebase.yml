@@ -1,0 +1,40 @@
+name: reviewer-closure-gazebase
+on:
+  push:
+    branches: ['validation/gazebase-reviewer21-20261214']
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [synthetic, empirical]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.14'
+      - name: Install exact frozen detector versions
+        run: |
+          python -m pip install -e '.[gazebase]'
+          python -c "from gazeaudit.gazebase_execution import verify_gazebase_software_versions; print(verify_gazebase_software_versions())"
+      - name: Diagnose detector behavior
+        run: python research/reviewer_closure/gazebase_diagnostics.py ${{ matrix.mode }}
+      - name: Archive aggregate-only results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reviewer-gazebase-${{ matrix.mode }}-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/gazebase-synthetic/
+            ${{ runner.temp }}/gazebase-public/
+          if-no-files-found: warn
+          retention-days: 90
