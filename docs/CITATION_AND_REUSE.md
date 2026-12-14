@@ -1,6 +1,6 @@
 # Citation, reporting, and reuse guidance
 
-GazeAudit **v0.3.0 is a published software release**. Its GitHub Release and public PyPI payload are independently verified. Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13. Zenodo publication is dashboard-reported; independent metadata and archive verification is pending.
+GazeAudit **v0.3.0 is a published software release**. Its GitHub Release and public PyPI payload are independently verified. Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13. Zenodo publication metadata and exact Git-tag archive contents are independently verified.
 
 See the [v0.3.0 external publication record](EXTERNAL_PUBLICATION_0.3.0.html) and [documentation provenance](reference/site-provenance/) for the current software/documentation identity boundary.
 
@@ -17,7 +17,7 @@ For v0.3.0, record at minimum:
 - exact Git commit when the analysis used development functionality beyond the release;
 - the frozen protocol fingerprint for any controlled validation or case-study analysis.
 
-The repository owner's dashboard reports version-specific DOIs for v0.3.0 ([10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124)) and v0.2.0 ([10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115)). The DOI `10.5281/zenodo.22757340` remains specific to the archived **v0.1.0** release.
+Independent public record and archive verification confirms version-specific DOIs for v0.3.0 ([10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124)) and v0.2.0 ([10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115)). The automatic archive family has concept DOI [10.5281/zenodo.22883114](https://doi.org/10.5281/zenodo.22883114). The DOI `10.5281/zenodo.22757340` remains specific to the separate manual **v0.1.0** archive.
 
 Do not infer archival publication from a version string alone. Match any DOI, tag, GitHub Release, PyPI distribution, or archive identifier to the exact software state actually used.
 
@@ -72,6 +72,6 @@ For the package's own scientific-MVP evidence, use the exact identities in the r
 
 The stable-release qualification procedure is documented in [`RELEASE.md`](RELEASE.md). Qualification, GitHub Release publication, PyPI publication, and archival/DOI publication are separate controlled actions.
 
-For v0.3.0, the GitHub Release and PyPI stages are verified. Zenodo publication is dashboard-reported; independent metadata and archive verification is pending.
+For v0.3.0, the GitHub Release and PyPI stages are verified. Zenodo publication metadata and exact Git-tag archive contents are independently verified.
 
-For historical v0.2.0, the GitHub Release and PyPI stages were verified. Zenodo remained outside that release tranche; the automatic GitHub integration archive was subsequently identified in the dashboard.
+For historical v0.2.0, the GitHub Release and PyPI stages were verified. Zenodo remained outside that release tranche; the automatic GitHub integration archive was subsequently independently verified.

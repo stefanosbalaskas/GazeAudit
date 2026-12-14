@@ -26,13 +26,13 @@ This workflow is for analyses intended to support a manuscript, validation recor
 
 ## 1. Record software identity
 
-For release 0.1.0:
+For the current release 0.3.0:
 
 ```bash
-python -m pip install gazeaudit==0.1.0
+python -m pip install gazeaudit==0.3.0
 ```
 
-The version-specific archive DOI is [10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340).
+The version-specific archive DOI is [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124). For earlier analyses, use v0.2.0 [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115) or v0.1.0 [10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340) as appropriate.
 
 For analyses run from development `main`, record the exact Git commit rather than describing the code only as “latest”.
 
@@ -260,11 +260,11 @@ Report:
 
 ## 14. Cite reproducibly
 
-For GazeAudit 0.1.0, cite the version DOI and record the software version or commit:
+For GazeAudit 0.3.0, cite the version DOI and record the software version or commit:
 
-> Balaskas, S. (2026). *GazeAudit: Measurement uncertainty and inferential robustness for eye-tracking research* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22757340
+> Balaskas, S. (2026). *GazeAudit: Measurement uncertainty and inferential robustness for eye-tracking research* (Version 0.3.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25188124
 
-Use the concept DOI `10.5281/zenodo.22757339` only when you intentionally want a reference that resolves to the latest archived version.
+Use the automatic GitHub archive concept DOI `10.5281/zenodo.22883114` only when intentionally citing that record family. The older manual archive concept DOI `10.5281/zenodo.22757339` belongs to a separate family.
 
 ## GazeAudit's own frozen evidence
 

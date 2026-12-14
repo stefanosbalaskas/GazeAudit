@@ -151,7 +151,7 @@ It means the frozen detector specification space did not satisfy its predeclared
 
 Record the exact software version and use the metadata in [`CITATION.cff`](https://github.com/stefanosbalaskas/GazeAudit/blob/main/CITATION.cff). The v0.3.0 GitHub Release and PyPI publication are independently verified in the repository release provenance. Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13.
 
-The owner's Zenodo dashboard reports the version-specific DOI [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124) for v0.3.0; public metadata and archive verification is pending. If an analysis used v0.1.0, its archived version-specific DOI remains `10.5281/zenodo.22757340`.
+The independently verified version-specific DOI for v0.3.0 is [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124); v0.2.0 is [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115). The automatic archive family concept DOI is [10.5281/zenodo.22883114](https://doi.org/10.5281/zenodo.22883114). If an analysis used v0.1.0, its archived version-specific DOI remains `10.5281/zenodo.22757340`.
 
 ## Should I cite a version or a Git commit?
 
