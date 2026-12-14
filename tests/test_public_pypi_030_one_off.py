@@ -25,7 +25,8 @@ PLAN = {
     os.environ.get("GITHUB_ACTIONS") != "true", reason="Hosted public audit only"
 )
 def test_public_pypi_release(tmp_path):
-    with urllib.request.urlopen("https://pypi.org/pypi/gazeaudit/0.3.0/json", timeout=60) as response:
+    url = "https://pypi.org/pypi/gazeaudit/0.3.0/json"
+    with urllib.request.urlopen(url, timeout=60) as response:
         metadata = json.load(response)
     assert metadata["info"]["version"] == "0.3.0"
     assert metadata["info"]["name"].lower() == "gazeaudit"
