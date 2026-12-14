@@ -64,7 +64,7 @@ def segments(frame,alg):
         except Exception as e:
             failures[category(e)]+=1
     counts={"finite_rows":int(finite.sum()),"eligible_rows":eligible,"skipped_short_rows":skipped,"attempted_segments":attempts,"successful_segments":ok,"failed_segments":attempts-ok,"labelled_finite_rows":int((finite & ~pd.Series(labels).astype(str).str.lower().isin(["undefined","nan","none","<na>"]).to_numpy()).sum())}
-    return labels,np.asarray(durations,float),counts,failures
+    return labels,np.asarray(durations,float),{k:int(v) for k,v in counts.items()},failures
 
 def synthetic():
     out=Path(os.environ["RUNNER_TEMP"])/"gazebase-synthetic";out.mkdir(exist_ok=True)
@@ -84,10 +84,19 @@ def synthetic():
                 lab=original(f,new(alg))
                 orig="success"
                 original_labels=int(len(lab))
+                original_message=None
             except Exception as e:
-                orig=category(e);original_labels=0
+                orig=category(e);original_labels=0;original_message=str(e)[:500]
+            # Bypass GazeAudit adapter on identical synthetic arrays to locate
+            # any exception in the external backend independently.
+            try:
+                rawlab,_=new(alg).detect(t,a[:,0],a[:,1],55.,47.4/1680)
+                direct_result="success" if len(rawlab)==len(f) else "wrong_length"
+                direct_message=None
+            except Exception as e:
+                direct_result=category(e);direct_message=str(e)[:500]
             labs,dur,c,errs=segments(f,alg)
-            rows.append({"case":case,"algorithm":alg,"original_result":orig,"original_label_count":original_labels,"segment_counts":c,"segment_failures":dict(errs),"segment_fixation_events":len(dur)})
+            rows.append({"case":case,"algorithm":alg,"original_result":orig,"original_label_count":original_labels,"original_exception_message":original_message,"direct_backend_result":direct_result,"direct_backend_exception_message":direct_message,"segment_counts":c,"segment_failures":dict(errs),"segment_fixation_events":len(dur)})
     report={"scope":"Synthetic mechanism probes, not historical failure proof.","versions":verify_gazebase_software_versions(),"rows":rows}
     (out/"synthetic.json").write_text(json.dumps(report,indent=2)+"\n")
     print(json.dumps(report))
