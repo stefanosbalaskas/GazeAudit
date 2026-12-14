@@ -1,6 +1,6 @@
 # GazeAudit release qualification
 
-**Stable-version candidate 0.3.0 — unpublished.** The prior development implementation passed hosted tests and scientific replay. The 0.2.0 instructions below are historical. Apply the same exact-main, pre-tag, tag-bound and publication gates with version 0.3.0. See [0.3.0 candidate release notes](RELEASE_NOTES_0.3.0.md). No tag, release, upload or DOI is claimed. Personal author verification and artifact review remain separate requirements.
+**GazeAudit 0.3.0 is published and verified on GitHub and PyPI.** See the [release notes](RELEASE_NOTES_0.3.0.md) and [publication record](EXTERNAL_PUBLICATION_0.3.0.html). Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13. Archival deposit and personal author verification remain separate. The following 0.2.0 procedure is preserved as historical qualification guidance.
 
 GazeAudit now carries **stable `0.2.0` candidate metadata** in the release-preparation
 branch. That metadata does not, by itself, mean that `v0.2.0` has been tagged or that a
