@@ -1,0 +1,9 @@
+# Native-quality qualification (separate validation branch)
+
+This workflow reconstructs the published calibration-block quality ranges from the exact original public OSF source (DOI 10.17605/OSF.IO/ZX7HC). The reference CSV contains the twelve retained rows transcribed from the published executed notebook at https://github.com/lukekorthals/pursuing-smooth-pursuits-data/blob/1d7ebec23e3fe20f6db952eefda1a0dd58ae09da/data_quality.ipynb. The excluded 82–144 segment of participant 21db28aa is not used. These are previously public reference values, not newly generated observations.
+
+The source is verified against the frozen manifest before and after analysis. The notebook used saved classified data. The new analysis reconstructs classifications from raw/clean records with explicit 50-ms blink padding, rolling window 1 and pinned companion implementation, so agreement is tested rather than assumed. Original companion fixation labels are classifier output, not ground truth. The precision metrics from GazeAudit use within-run consecutive samples and a declared 1.5-ms gap; vendor accuracy is parsed from validation summaries, not independently measured against target samples. Loss denominators are received samples within target epochs; expected-sample loss is unavailable. The comparison scope is the published calibration-block trial ranges, not the exact AOI analysis subset.
+
+Only aggregate descriptive tables and an aggregate gate summary may be published as workflow artifacts. Raw recordings, participant-level tables and detailed logs are not committed or uploaded. PASS requires complete identity/accounting, all sixty reference comparisons, and all native precision blocks. QUALIFIED or INCOMPLETE is not a pass and requires interpretation. A source transfer or computational failure also fails the workflow.
+
+This branch is for hosted empirical qualification, not a release or merge proposal.
