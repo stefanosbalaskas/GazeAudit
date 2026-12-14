@@ -260,7 +260,7 @@ Those additions do **not** retroactively alter the frozen GazeBase (`incomplete`
 
 For analyses using release `0.3.0`, record the exact software version and use the citation metadata in [`CITATION.cff`](CITATION.cff). The verified GitHub Release and PyPI publication record is preserved in [`release/0.3.0-external-publication-verification.json`](release/0.3.0-external-publication-verification.json).
 
-A version-specific DOI for `0.3.0` is pending archival deposition and verification. Release `0.2.0` was not deposited to Zenodo in its publication tranche. Analyses that used release `0.1.0` can cite its version-specific Zenodo DOI **[10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340)**. The Zenodo concept DOI **[10.5281/zenodo.22757339](https://doi.org/10.5281/zenodo.22757339)** identifies the archived Zenodo record family; it should not be presented as a version-specific DOI for `0.2.0` or `0.3.0`.
+Version-specific Zenodo DOIs reported by the repository owner's GitHub integration dashboard: **v0.3.0 [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124)** and **v0.2.0 [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115)**. The previously independently verified v0.1.0 archive remains [10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340). Public metadata and archive verification for v0.3.0 and v0.2.0 is pending. Use the DOI for the version actually used; the historical v0.1.0 concept DOI is not a version-specific DOI for either later release.
 
 ## License
 

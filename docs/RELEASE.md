@@ -1,6 +1,6 @@
 # GazeAudit release qualification
 
-**GazeAudit 0.3.0 is published and verified on GitHub and PyPI.** See the [release notes](RELEASE_NOTES_0.3.0.md) and [publication record](EXTERNAL_PUBLICATION_0.3.0.html). Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13. Archival deposit and personal author verification remain separate. The following 0.2.0 procedure is preserved as historical qualification guidance.
+**GazeAudit 0.3.0 is published and verified on GitHub and PyPI.** See the [release notes](RELEASE_NOTES_0.3.0.md) and [publication record](EXTERNAL_PUBLICATION_0.3.0.html). Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13. The owner's Zenodo dashboard reports automatic archival DOI [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124); public record verification and personal author verification remain separate. The following 0.2.0 procedure is preserved as historical qualification guidance.
 
 GazeAudit now carries **stable `0.2.0` candidate metadata** in the release-preparation
 branch. That metadata does not, by itself, mean that `v0.2.0` has been tagged or that a

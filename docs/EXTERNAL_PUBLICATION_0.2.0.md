@@ -50,9 +50,7 @@ The wheel and source-distribution hashes verified from PyPI are identical to the
 
 ## Zenodo boundary
 
-The v0.2.0 publication record states `not_published_in_this_tranche` for Zenodo.
-
-Therefore GazeAudit **does not claim a version-specific Zenodo DOI for v0.2.0**.
+The original v0.2.0 publication record stated `not_published_in_this_tranche` for the separately controlled deposit. On 2026-12-14 the owner's GitHub integration dashboard reported a published v0.2.0 archive, DOI [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115). Status: `published_dashboard_reported`; independent metadata and archive verification is pending. The reported automatic repository archive must not be conflated with the qualified PyPI sdist.
 
 The DOI `10.5281/zenodo.22757340` remains the version-specific archive for **v0.1.0**, not v0.2.0.
 

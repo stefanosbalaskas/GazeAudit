@@ -28,7 +28,7 @@ Both downloaded workflow archives passed ZIP CRC and SHA-256 verification; their
 
 ## Zenodo
 
-Status: `pending_external_deposit`. No version-specific DOI is asserted. The earlier v0.1.0 DOI `10.5281/zenodo.22757340` is not a DOI for v0.3.0. The v0.2.0 publication tranche did not include Zenodo. The existing record family has concept DOI `10.5281/zenodo.22757339`. Owner confirmation of third-party reference-material redistribution rights remains required.
+Status: `published_dashboard_reported`. The repository owner's Zenodo GitHub integration dashboard reports v0.3.0 published with DOI [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124). Independent public metadata and archive verification is pending. This is a GitHub-linked repository archive, not evidence that the separately qualified PyPI sdist was deposited. The v0.2.0 dashboard entry reports [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115). The earlier v0.1.0 DOI `10.5281/zenodo.22757340` is not a DOI for v0.3.0. No new manual deposit is needed. The planned sdist deposit was superseded by the reported automatic archival route; redistribution rights and public creator metadata have not been independently certified.
 
 ## Scientific boundaries
 
