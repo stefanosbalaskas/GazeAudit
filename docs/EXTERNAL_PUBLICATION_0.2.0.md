@@ -50,7 +50,11 @@ The wheel and source-distribution hashes verified from PyPI are identical to the
 
 ## Zenodo boundary
 
-The original v0.2.0 publication record stated `not_published_in_this_tranche` for the separately controlled deposit. On 2026-12-14 the owner's GitHub integration dashboard reported a published v0.2.0 archive, DOI [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115). Status: `published_dashboard_reported`; independent metadata and archive verification is pending. The reported automatic repository archive must not be conflated with the qualified PyPI sdist.
+The original v0.2.0 verification record stated `not_published_in_this_tranche` for the separately controlled deposit. The owner-linked automatic archive was independently verified on 2026-12-14; the original observation is preserved in the machine-readable history.
+
+Status: `published_verified`. Version-specific DOI: **[10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115)**. The automatic GitHub integration record family has concept DOI [10.5281/zenodo.22883114](https://doi.org/10.5281/zenodo.22883114). Zenodo lists Stefanos Balaskas as creator, Software as resource type, and MIT as license metadata. Public metadata and archive contents were independently checked in [workflow 49274266047](https://github.com/stefanosbalaskas/GazeAudit/actions/runs/49274266047), job 151600204366.
+
+The archived GitHub tag ZIP contains 491 files (1310220 bytes). Its reported checksum `md5:e55aaa4d4059b7bef8723c2933107e24`, CRC and size passed; SHA-256 is `59745274221f76ced01e380f958dcded52aefaa10a4606aba68964a0cc4ac69b`. Every file matches the corresponding public GitHub tag archive by normalized path and SHA-256 (zero missing, extra or different files). This is a repository archive, **not** the qualified PyPI sdist. Third-party redistribution rights are not independently certified by this byte-level audit.
 
 The DOI `10.5281/zenodo.22757340` remains the version-specific archive for **v0.1.0**, not v0.2.0.
 
@@ -71,6 +75,6 @@ When an analysis used v0.2.0:
 1. record `gazeaudit==0.2.0`;
 2. cite the software using the repository's current [`CITATION.cff`](https://github.com/stefanosbalaskas/GazeAudit/blob/main/CITATION.cff);
 3. record the exact Git commit as well if the analysis relied on development code beyond the release;
-4. do not attach the v0.1.0 Zenodo DOI to v0.2.0.
+4. cite the verified v0.2.0 DOI [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115), not the v0.1.0 DOI.
 
 See [Documentation provenance]({{ '/docs/reference/site-provenance/' | relative_url }}) for the distinction between release, current documentation, and frozen scientific evidence.

@@ -28,7 +28,11 @@ Both downloaded workflow archives passed ZIP CRC and SHA-256 verification; their
 
 ## Zenodo
 
-Status: `published_dashboard_reported`. The repository owner's Zenodo GitHub integration dashboard reports v0.3.0 published with DOI [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124). Independent public metadata and archive verification is pending. This is a GitHub-linked repository archive, not evidence that the separately qualified PyPI sdist was deposited. The v0.2.0 dashboard entry reports [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115). The earlier v0.1.0 DOI `10.5281/zenodo.22757340` is not a DOI for v0.3.0. No new manual deposit is needed. The planned sdist deposit was superseded by the reported automatic archival route; redistribution rights and public creator metadata have not been independently certified.
+Status: `published_verified`. Version-specific DOI: **[10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124)**. The automatic GitHub integration record family has concept DOI [10.5281/zenodo.22883114](https://doi.org/10.5281/zenodo.22883114). Zenodo lists Stefanos Balaskas as creator, Software as resource type, and MIT as license metadata. Public metadata and archive contents were independently checked in [workflow 49274266047](https://github.com/stefanosbalaskas/GazeAudit/actions/runs/49274266047), job 151600204366.
+
+The archived GitHub tag ZIP contains 531 files (1385196 bytes). Its reported checksum `md5:54c1a83ffcafd79d38b71394cb000d02`, CRC and size passed; SHA-256 is `79cc792dcbc86fb93f617bf80195fbfd60cce6366b67c82eff0d1b22180811f9`. Every file matches the corresponding public GitHub tag archive by normalized path and SHA-256 (zero missing, extra or different files). This is a repository archive, **not** the qualified PyPI sdist. Third-party redistribution rights are not independently certified by this byte-level audit.
+
+The separately planned manual sdist deposit was not needed. The v0.2.0 DOI is [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115); the earlier manual v0.1.0 DOI [10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340) is not a DOI for v0.3.0.
 
 ## Scientific boundaries
 

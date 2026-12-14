@@ -15,11 +15,11 @@ The public GazeAudit site follows the repository's default branch and therefore 
 - GitHub release: [v0.3.0](https://github.com/stefanosbalaskas/GazeAudit/releases/tag/v0.3.0)
 - PyPI: [gazeaudit 0.3.0](https://pypi.org/project/gazeaudit/0.3.0/)
 - External publication verification: [release/0.3.0-external-publication-verification.json](https://github.com/stefanosbalaskas/GazeAudit/blob/main/release/0.3.0-external-publication-verification.json)
-- Dashboard-reported v0.3.0 Zenodo DOI: [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124)
-- Dashboard-reported v0.2.0 Zenodo DOI: [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115)
+- Verified v0.3.0 Zenodo DOI: [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124)
+- Verified v0.2.0 Zenodo DOI: [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115)
 - Archived v0.1.0 Zenodo DOI: [10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340)
 
-The v0.3.0 GitHub Release and PyPI publication are verified. Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13. The owner's Zenodo dashboard reports automatic publication of v0.3.0 and v0.2.0; independent public metadata and archive verification is pending. The v0.1.0 DOI remains specific to that historical archive.
+The v0.3.0 GitHub Release and PyPI publication are verified. Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13. The automatic Zenodo archives for v0.3.0 and v0.2.0 passed public metadata, checksum and per-file tag verification. They share concept DOI [10.5281/zenodo.22883114](https://doi.org/10.5281/zenodo.22883114). The v0.1.0 DOI remains specific to the earlier separate manual archive.
 
 When reproducing an analysis, cite and install the release/version actually used rather than assuming that current `main` is equivalent to v0.3.0.
 
