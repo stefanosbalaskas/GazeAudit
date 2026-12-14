@@ -18,14 +18,30 @@ def _run_gate(*args: str) -> subprocess.CompletedProcess[str]:
     )
 
 
-def test_current_dev_metadata_is_eligible_for_nonpublishing_qualification() -> None:
-    result = _run_gate("--expected-version", "0.3.0.dev1", "--require-changelog-entry")
-    assert result.returncode == 0, result.stderr
-    assert "eligible metadata for 0.3.0.dev1" in result.stdout
-
-
-def test_current_dev_metadata_is_not_stable_release_eligible() -> None:
+def test_current_stable_metadata_is_eligible_for_nonpublishing_qualification() -> None:
     result = _run_gate(
+        "--expected-version", "0.3.0", "--require-stable", "--require-changelog-entry"
+    )
+    assert result.returncode == 0, result.stderr
+    assert "eligible metadata for 0.3.0" in result.stdout
+
+
+def test_development_metadata_is_not_stable_release_eligible(tmp_path: Path) -> None:
+    (tmp_path / "pyproject.toml").write_text(
+        '[project]\nname = "gazeaudit"\nversion = "0.3.0.dev1"\n',
+        encoding="utf-8",
+    )
+    (tmp_path / "CITATION.cff").write_text(
+        'cff-version: 1.2.0\nversion: "0.3.0.dev1"\n',
+        encoding="utf-8",
+    )
+    (tmp_path / "CHANGELOG.md").write_text(
+        "# Changelog\n\n## 0.3.0.dev1 — development candidate, unpublished\n",
+        encoding="utf-8",
+    )
+    result = _run_gate(
+        "--project-root",
+        str(tmp_path),
         "--expected-version",
         "0.3.0.dev1",
         "--tag",

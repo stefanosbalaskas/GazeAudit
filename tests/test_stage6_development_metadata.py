@@ -5,8 +5,8 @@ from packaging.requirements import Requirement
 import gazeaudit
 
 
-def test_development_version_matches_installed_metadata():
-    assert gazeaudit.__version__ == version("gazeaudit") == "0.3.0.dev1"
+def test_runtime_version_matches_installed_metadata():
+    assert gazeaudit.__version__ == version("gazeaudit") == "0.3.0"
 
 
 def test_spatial_dependency_is_explicit_and_core_unchanged():
