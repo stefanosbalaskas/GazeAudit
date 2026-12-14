@@ -1,0 +1,10 @@
+{
+  "schema": "gazeaudit-nh-pooled-exploratory-v1",
+  "date": "2026-12-14",
+  "base": "750e191069abd5a16d5a6016e781d8f6eedd50b3",
+  "previous_diagnostic_run": 49387942624,
+  "reason": "Within-short-segment adaptive threshold estimation can be underdetermined or fail to converge. Use all noise-cleaned eligible velocities from a recording for one threshold pair; preserve explicit NaN separators between segments. No parameter tuning, imputed coordinates, arbitrary threshold fallback or forced convergence.",
+  "inputs": "Same selected source fingerprint and fixed cohort as previous diagnostic; pEYES 0.2.2, pymovements 0.28.0, native 1000 Hz, finite segments >=40 samples",
+  "gate": "Every eligible segment must execute and yield a usable stream median with at least one fixation; all failed/short rows remain unlabelled; report coverage against original cohort, not changing denominator",
+  "limit": "Post-outcome exploratory different threshold scope, not a validation of latent event labels or restoration of frozen protocol."
+}
