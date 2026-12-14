@@ -1,0 +1,52 @@
+{
+  "schema": "gazeaudit-external-publication-plan-v1",
+  "version": "0.3.0",
+  "tag": "v0.3.0",
+  "source_commit": "6c80b0048cf78f50bbc792ba74a8640e560e09ec",
+  "source_tree": "3d045414c0074b414e892d9af6409fdd75acee7e",
+  "github_release": {
+    "url": "https://github.com/stefanosbalaskas/GazeAudit/releases/tag/v0.3.0",
+    "release_id": 481487478,
+    "publication_run_id": 49269081676,
+    "payload_artifact_id": 16740089500,
+    "payload_archive_digest": "sha256:08c085740c2e97e46251c32a5b3dd8ebab71181ad3fd1e97a4cef1962afa5c53"
+  },
+  "payload": {
+    "wheel": {
+      "filename": "gazeaudit-0.3.0-py3-none-any.whl",
+      "sha256": "3bdbf026c53b4cbf7ac1ec3c280001ef24d331c77956ec74d0bae26c51feb8b0",
+      "size_bytes": 226730
+    },
+    "sdist": {
+      "filename": "gazeaudit-0.3.0.tar.gz",
+      "sha256": "5e55fdfe1122f92ba9ceb13933dbccefc25b4cf260bf551bcf52c8dba8239c85",
+      "size_bytes": 972467
+    }
+  },
+  "pypi": {
+    "authorized": true,
+    "project": "gazeaudit",
+    "authentication": "trusted-publishing-oidc",
+    "workflow": ".github/workflows/publish-pypi.yml",
+    "environment": "pypi",
+    "project_url": "https://pypi.org/project/gazeaudit/",
+    "version": "0.3.0",
+    "status": "pending_external_configuration"
+  },
+  "zenodo": {
+    "authorized": true,
+    "mode": "manual-existing-release-deposit",
+    "resource_type": "software",
+    "metadata_source": "CITATION.cff@v0.3.0",
+    "single_file": "gazeaudit-0.3.0.tar.gz",
+    "single_file_sha256": "5e55fdfe1122f92ba9ceb13933dbccefc25b4cf260bf551bcf52c8dba8239c85",
+    "version_doi": null,
+    "concept_doi": null,
+    "status": "pending_external_deposit"
+  },
+  "scientific_record": {
+    "gazebase": "incomplete",
+    "korthals": "robust_negative",
+    "pedrotti": "materially_fragile"
+  }
+}
