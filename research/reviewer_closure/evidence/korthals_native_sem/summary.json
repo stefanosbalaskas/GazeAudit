@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "source_lock_pass": true,
+  "source_manifest_fingerprint": "04dd531fb5e0eaa8aa77cb3743d7dadfd4c218895f7edf8186cc3ff9362b7541",
+  "participants": 10,
+  "blocks": 12,
+  "reference_comparisons": {
+    "vendor_mean_error": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.0
+    },
+    "vendor_max_error": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.0
+    },
+    "published_loss": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.004804586338211347
+    },
+    "published_precision": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.004667379462678409
+    },
+    "centroid_precision_oracle": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 0.0
+    },
+    "radial_sem_iid_oracle": {
+      "checks": 12,
+      "passed": 12,
+      "max_absolute_difference": 1.734723475976807e-18
+    }
+  },
+  "reference_comparisons_passed": 72,
+  "reference_comparisons_total": 72,
+  "native_precision_complete": true,
+  "eligible_fixations_total": 9902,
+  "sem_interpretation": "Descriptive IID centroid standard errors; temporal dependence not adjusted; no participant-level tables redistributed.",
+  "participant_error_counts": {},
+  "quality_error_counts": {},
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "pandas": "2.3.3",
+  "execution_commit": "d8b2e585f9a9c589ab1c9379953511a964ee9d04",
+  "run_id": "49387278647",
+  "scope": "Published validation-block ranges; native received-sample loss; reconstructed classified fixation runs, not ground truth or the exact AOI subset. Vendor summary accuracy, not direct target-sample accuracy. Expected-sample loss unavailable."
+}

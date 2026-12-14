@@ -5,8 +5,18 @@
   "frozen_classifications_unchanged": true,
   "comments": {
     "3": {
-      "status": "empirical_execution_running",
-      "run": 49387278647
+      "status": "verified_primary_empirical_metrics_complete",
+      "run": 49387278647,
+      "job": 152001638167,
+      "artifact": 16807632141,
+      "artifact_sha256": "5b6d150931fabbb1e8443c22562a3d3c6cdbc7aa426220160e78a587931aa29a",
+      "checks": "72/72",
+      "eligible_fixation_runs": 9902,
+      "scope": "Korthals native published block ranges; other datasets' calibration metrics not inferred",
+      "files": {
+        "quality_descriptives.csv": "3499ca49f14c0fe219fd575134fd210072226604e76cb40f59aa00fba8d537b3",
+        "summary.json": "9591b2ba74bd628c6b34c59336e81d3a0adec7dcbf8b6f34f14fb6956b520666"
+      }
     },
     "14": {
       "status": "empirical_execution_running",
