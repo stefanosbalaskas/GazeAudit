@@ -1,0 +1,251 @@
+assignment,scale,bias,anisotropy,exclusion_reason,spec_id,estimate,status
+deterministic,0.0,none,isotropic,,0.0,-0.098640875645044,evaluated
+deterministic,0.0,none,0,redundant deterministic error parameters,,,excluded
+deterministic,0.0,none,45,redundant deterministic error parameters,,,excluded
+deterministic,0.0,none,90,redundant deterministic error parameters,,,excluded
+deterministic,0.0,none,135,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x+,0,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x+,45,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x+,90,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x+,135,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x-,0,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x-,45,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x-,90,redundant deterministic error parameters,,,excluded
+deterministic,0.0,x-,135,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y+,0,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y+,45,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y+,90,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y+,135,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y-,0,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y-,45,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y-,90,redundant deterministic error parameters,,,excluded
+deterministic,0.0,y-,135,redundant deterministic error parameters,,,excluded
+deterministic,0.5,none,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,0.5,none,0,redundant deterministic error parameters,,,excluded
+deterministic,0.5,none,45,redundant deterministic error parameters,,,excluded
+deterministic,0.5,none,90,redundant deterministic error parameters,,,excluded
+deterministic,0.5,none,135,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x+,0,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x+,45,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x+,90,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x+,135,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x-,0,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x-,45,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x-,90,redundant deterministic error parameters,,,excluded
+deterministic,0.5,x-,135,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y+,0,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y+,45,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y+,90,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y+,135,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y-,0,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y-,45,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y-,90,redundant deterministic error parameters,,,excluded
+deterministic,0.5,y-,135,redundant deterministic error parameters,,,excluded
+deterministic,1.0,none,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.0,none,0,redundant deterministic error parameters,,,excluded
+deterministic,1.0,none,45,redundant deterministic error parameters,,,excluded
+deterministic,1.0,none,90,redundant deterministic error parameters,,,excluded
+deterministic,1.0,none,135,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x+,0,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x+,45,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x+,90,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x+,135,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x-,0,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x-,45,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x-,90,redundant deterministic error parameters,,,excluded
+deterministic,1.0,x-,135,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y+,0,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y+,45,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y+,90,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y+,135,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y-,0,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y-,45,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y-,90,redundant deterministic error parameters,,,excluded
+deterministic,1.0,y-,135,redundant deterministic error parameters,,,excluded
+deterministic,1.5,none,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.5,none,0,redundant deterministic error parameters,,,excluded
+deterministic,1.5,none,45,redundant deterministic error parameters,,,excluded
+deterministic,1.5,none,90,redundant deterministic error parameters,,,excluded
+deterministic,1.5,none,135,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x+,0,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x+,45,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x+,90,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x+,135,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x-,0,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x-,45,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x-,90,redundant deterministic error parameters,,,excluded
+deterministic,1.5,x-,135,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y+,0,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y+,45,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y+,90,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y+,135,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y-,0,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y-,45,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y-,90,redundant deterministic error parameters,,,excluded
+deterministic,1.5,y-,135,redundant deterministic error parameters,,,excluded
+deterministic,2.0,none,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,2.0,none,0,redundant deterministic error parameters,,,excluded
+deterministic,2.0,none,45,redundant deterministic error parameters,,,excluded
+deterministic,2.0,none,90,redundant deterministic error parameters,,,excluded
+deterministic,2.0,none,135,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x+,0,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x+,45,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x+,90,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x+,135,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x-,0,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x-,45,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x-,90,redundant deterministic error parameters,,,excluded
+deterministic,2.0,x-,135,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y+,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y+,0,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y+,45,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y+,90,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y+,135,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y-,isotropic,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y-,0,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y-,45,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y-,90,redundant deterministic error parameters,,,excluded
+deterministic,2.0,y-,135,redundant deterministic error parameters,,,excluded
+gaussian,0.0,none,isotropic,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,none,0,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,none,45,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,none,90,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,none,135,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x+,isotropic,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x+,0,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x+,45,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x+,90,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x+,135,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x-,isotropic,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x-,0,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x-,45,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x-,90,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,x-,135,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y+,isotropic,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y+,0,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y+,45,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y+,90,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y+,135,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y-,isotropic,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y-,0,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y-,45,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y-,90,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.0,y-,135,zero covariance outside Gaussian contract,,,excluded
+gaussian,0.5,none,isotropic,,1.0,-0.08916533492404106,evaluated
+gaussian,0.5,none,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,none,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,none,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,none,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x+,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x+,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x+,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x+,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x+,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x-,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x-,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x-,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x-,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,x-,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y+,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y+,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y+,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y+,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y+,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y-,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y-,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y-,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y-,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,0.5,y-,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,none,isotropic,,2.0,-0.07400691663684392,evaluated
+gaussian,1.0,none,0,,3.0,-0.07492322942868496,evaluated
+gaussian,1.0,none,45,,4.0,-0.07377600560041582,evaluated
+gaussian,1.0,none,90,,5.0,-0.07509889240248957,evaluated
+gaussian,1.0,none,135,,6.0,-0.07554557788285897,evaluated
+gaussian,1.0,x+,isotropic,,7.0,-0.06748210464649954,evaluated
+gaussian,1.0,x+,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,x+,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,x+,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,x+,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,x-,isotropic,,8.0,-0.07565203982956407,evaluated
+gaussian,1.0,x-,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,x-,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,x-,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,x-,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,y+,isotropic,,9.0,-0.062313188676777875,evaluated
+gaussian,1.0,y+,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,y+,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,y+,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,y+,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,y-,isotropic,,10.0,-0.08096416318796973,evaluated
+gaussian,1.0,y-,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,y-,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,y-,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.0,y-,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,none,isotropic,,11.0,-0.059337542376848816,evaluated
+gaussian,1.5,none,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,none,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,none,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,none,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x+,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x+,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x+,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x+,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x+,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x-,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x-,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x-,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x-,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,x-,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y+,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y+,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y+,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y+,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y+,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y-,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y-,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y-,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y-,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,1.5,y-,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,none,isotropic,,12.0,-0.046996167371316816,evaluated
+gaussian,2.0,none,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,none,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,none,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,none,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x+,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x+,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x+,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x+,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x+,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x-,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x-,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x-,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x-,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,x-,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y+,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y+,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y+,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y+,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y+,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y-,isotropic,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y-,0,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y-,45,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y-,90,outside declared one-factor-at-a-time sensitivity set,,,excluded
+gaussian,2.0,y-,135,outside declared one-factor-at-a-time sensitivity set,,,excluded
