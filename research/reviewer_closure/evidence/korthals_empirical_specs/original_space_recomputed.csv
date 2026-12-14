@@ -1,0 +1,5 @@
+spec_id,assignment,scale,estimate
+0,deterministic,0.0,-0.098640875645044
+1,gaussian,0.5,-0.08916533492404106
+2,gaussian,1.0,-0.07400691663684392
+3,gaussian,2.0,-0.046996167371316816
