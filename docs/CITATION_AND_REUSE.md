@@ -73,3 +73,5 @@ For the package's own scientific-MVP evidence, use the exact identities in the r
 The stable-release qualification procedure is documented in [`RELEASE.md`](RELEASE.md). Qualification, GitHub Release publication, PyPI publication, and archival/DOI publication are separate controlled actions.
 
 For v0.3.0, the GitHub Release and PyPI stages are verified. Zenodo deposition remains pending.
+
+For historical v0.2.0, the GitHub Release and PyPI stages were verified. Zenodo remained outside that release tranche.
