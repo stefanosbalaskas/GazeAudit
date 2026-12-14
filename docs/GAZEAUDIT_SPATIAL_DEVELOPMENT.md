@@ -1,6 +1,6 @@
 # Spatial AOI sensitivity and measurement quality (development candidate)
 
-**Unpublished API, 0.3.0.dev1.** This is an additive interface, not a new official release. Install from the verified candidate source with its `spatial` extra for SciPy-dependent functionality. Published 0.2.0 does not contain these new APIs. The original APIs and scientific protocols remain available.
+**Unpublished API, 0.3.0 stable-version candidate.** This is an additive interface, not a new official release. Install from the verified candidate source with its `spatial` extra for SciPy-dependent functionality. Published 0.2.0 does not contain these new APIs. The original APIs and scientific protocols remain available.
 
 ## Data contract and workflow
 
@@ -31,4 +31,4 @@ See `examples/spatial_sensitivity_development.py`. Its data are synthetic, not a
 
 ## Historical correction and evidence boundary
 
-The proposed Korthals correction is in `KORTHALS_REPORTING_CORRECTION_20261214.md`. The archived scientific result JSON remains byte-identical. The portable manifest fix preserves the historical POSIX lexical record ordering, and does not change any raw file, endpoint, exclusion or protocol. The new shared-error scenarios are illustrative assumptions, not empirically estimated block variance. The candidate must pass the canonical build and cross-version CI gates before public release.
+The proposed Korthals correction is in `KORTHALS_REPORTING_CORRECTION_20261214.md`. The archived scientific result JSON remains byte-identical. The portable manifest fix preserves the historical POSIX lexical record ordering, and does not change any raw file, endpoint, exclusion or protocol. The new shared-error scenarios are illustrative assumptions, not empirically estimated block variance. The development implementation passed canonical build, cross-version CI, native-quality and synthetic replay checks. The versioned stable candidate requires its own CI and publication qualification. See [hosted evidence](../research/validation_20261214/README.md).

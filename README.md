@@ -1,6 +1,6 @@
 # GazeAudit
 
-**Unpublished development candidate 0.3.0.dev1.** The public release remains 0.2.0. See [development usage](docs/GAZEAUDIT_SPATIAL_DEVELOPMENT.md) for the new APIs and limitations.
+**Unpublished stable-version candidate 0.3.0.** The public release remains 0.2.0. See [development usage](docs/GAZEAUDIT_SPATIAL_DEVELOPMENT.md) and [hosted evidence](research/validation_20261214/README.md) for the new APIs, validation and limitations. A version number is not evidence of publication.
 
 **Measurement uncertainty and inferential robustness for eye-tracking research.**
 

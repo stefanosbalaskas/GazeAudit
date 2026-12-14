@@ -1,6 +1,6 @@
 # GazeAudit release qualification
 
-**Local development candidate 0.3.0.dev1 — unpublished.** The stable gate must reject this version. The 0.2.0 instructions below are historical. The new candidate must undergo separate canonical builds, CI and author approval before release.
+**Stable-version candidate 0.3.0 — unpublished.** The prior development implementation passed hosted tests and scientific replay. The 0.2.0 instructions below are historical. Apply the same exact-main, pre-tag, tag-bound and publication gates with version 0.3.0. See [0.3.0 candidate release notes](RELEASE_NOTES_0.3.0.md). No tag, release, upload or DOI is claimed. Personal author verification and artifact review remain separate requirements.
 
 GazeAudit now carries **stable `0.2.0` candidate metadata** in the release-preparation
 branch. That metadata does not, by itself, mean that `v0.2.0` has been tagged or that a
