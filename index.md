@@ -52,6 +52,7 @@ page_type: landing
     </div>
     <pre class="install-command"><code>pip install gazeaudit==0.3.0</code></pre>
     <div class="band-links">
+      <a href="https://doi.org/10.5281/zenodo.25188124">Zenodo DOI 0.3.0</a>
       <a href="{{ '/docs/reference/site-provenance/' | relative_url }}">Docs provenance</a>
       <a href="https://pypi.org/project/gazeaudit/0.3.0/">PyPI 0.3.0</a>
     </div>

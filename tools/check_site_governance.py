@@ -213,7 +213,10 @@ def check_site_contract() -> None:
         raise SystemExit("site governance: provenance page missing: " + ", ".join(missing))
     required_publication = (
         "published and verified",
-        "pending_external_deposit",
+        "published_verified",
+        "10.5281/zenodo.22883114",
+        "10.5281/zenodo.25188124",
+        "10.5281/zenodo.22883115",
         "gazeaudit-0.3.0-py3-none-any.whl",
         "10.5281/zenodo.22757340",
     )

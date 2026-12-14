@@ -53,7 +53,57 @@
     }
   },
   "zenodo": {
-    "status": "not_published_in_this_tranche"
+    "status": "published_verified",
+    "record_id": 22883115,
+    "record_url": "https://zenodo.org/records/22883115",
+    "version_doi": "10.5281/zenodo.22883115",
+    "concept_doi": "10.5281/zenodo.22883114",
+    "concept_record_id": "22883114",
+    "publication_date": "2026-09-21",
+    "verified_date": "2026-12-14",
+    "publication_route": "github_integration",
+    "archive_type": "github_tag_source_zip",
+    "not_pypi_sdist": true,
+    "resource_type": "software",
+    "license_metadata": "mit-license",
+    "creators": [
+      {
+        "affiliation": null,
+        "name": "Balaskas, Stefanos"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/stefanosbalaskas/GazeAudit/tree/v0.2.0",
+        "relation": "isSupplementTo",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "files": [
+      {
+        "checksum": "md5:e55aaa4d4059b7bef8723c2933107e24",
+        "different": [],
+        "extra": [],
+        "github_tag_file_inventory_match": true,
+        "key": "stefanosbalaskas/GazeAudit-v0.2.0.zip",
+        "member_count": 491,
+        "missing": [],
+        "sha256": "59745274221f76ced01e380f958dcded52aefaa10a4606aba68964a0cc4ac69b",
+        "size": 1310220
+      }
+    ],
+    "public_metadata_verification": "pass",
+    "archive_content_verification": "pass",
+    "verification_run_id": 49274266047,
+    "verification_job_id": 151600204366,
+    "verification_commit": "13e3ff45178a3529b90e67ba8fdc7d8a0dd76382",
+    "verification_branch": "dev/verify-zenodo-030",
+    "archive_verification_method": "Public Zenodo API and download; reported checksum, ZIP CRC, size and normalized per-file SHA-256 comparison to GitHub codeload ZIP of the corresponding tag.",
+    "redistribution_rights": "not independently certified; archived source was already published through the owner-linked GitHub integration",
+    "previous_verification_record": {
+      "status": "not_published_in_this_tranche"
+    }
   },
   "scientific_record": {
     "gazebase": "incomplete",

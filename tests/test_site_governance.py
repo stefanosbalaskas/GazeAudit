@@ -73,5 +73,8 @@ def test_sensitivity_learning_path_and_publication_page_are_governed() -> None:
     ):
         assert route in verifier
     publication = (ROOT / "docs" / "EXTERNAL_PUBLICATION_0.3.0.md").read_text(encoding="utf-8")
-    assert "pending_external_deposit" in publication
+    assert "published_verified" in publication
+    assert "10.5281/zenodo.22883114" in publication
+    assert "10.5281/zenodo.25188124" in publication
+    assert "10.5281/zenodo.22883115" in publication
     assert "published and verified" in publication

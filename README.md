@@ -1,5 +1,7 @@
 # GazeAudit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25188124.svg)](https://doi.org/10.5281/zenodo.25188124)
+
 **GazeAudit 0.3.0 is published and verified.** See [release notes](docs/RELEASE_NOTES_0.3.0.md), [spatial sensitivity and quality usage](docs/GAZEAUDIT_SPATIAL_DEVELOPMENT.md) and [hosted evidence](research/validation_20261214/README.md). The software retains its Alpha classifier; publication does not certify universal validity. Public PyPI download, checksum and clean-install verification passed on Python 3.10–3.13.
 
 **Measurement uncertainty and inferential robustness for eye-tracking research.**
@@ -260,7 +262,7 @@ Those additions do **not** retroactively alter the frozen GazeBase (`incomplete`
 
 For analyses using release `0.3.0`, record the exact software version and use the citation metadata in [`CITATION.cff`](CITATION.cff). The verified GitHub Release and PyPI publication record is preserved in [`release/0.3.0-external-publication-verification.json`](release/0.3.0-external-publication-verification.json).
 
-A version-specific DOI for `0.3.0` is pending archival deposition and verification. Release `0.2.0` was not deposited to Zenodo in its publication tranche. Analyses that used release `0.1.0` can cite its version-specific Zenodo DOI **[10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340)**. The Zenodo concept DOI **[10.5281/zenodo.22757339](https://doi.org/10.5281/zenodo.22757339)** identifies the archived Zenodo record family; it should not be presented as a version-specific DOI for `0.2.0` or `0.3.0`.
+Version-specific Zenodo archives are independently verified: **v0.3.0 [10.5281/zenodo.25188124](https://doi.org/10.5281/zenodo.25188124)** and **v0.2.0 [10.5281/zenodo.22883115](https://doi.org/10.5281/zenodo.22883115)**. The GitHub integration archive family has concept DOI [10.5281/zenodo.22883114](https://doi.org/10.5281/zenodo.22883114). The earlier, separate v0.1.0 archive remains [10.5281/zenodo.22757340](https://doi.org/10.5281/zenodo.22757340) (historical manual concept DOI [10.5281/zenodo.22757339](https://doi.org/10.5281/zenodo.22757339)). Cite the exact version used. These automatic archives preserve the Git tag contents, not the separately built PyPI distributions.
 
 ## License
 

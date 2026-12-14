@@ -6,6 +6,8 @@ authors:
   - family-names: Balaskas
     given-names: Stefanos
 version: "0.3.0"
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25188124
 repository-code: "https://github.com/stefanosbalaskas/GazeAudit"
 url: "https://github.com/stefanosbalaskas/GazeAudit"
 license: MIT
