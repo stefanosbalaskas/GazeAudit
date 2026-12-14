@@ -3,7 +3,6 @@ import hashlib
 import json
 import os
 import subprocess
-import sys
 import urllib.request
 import venv
 
@@ -22,7 +21,9 @@ PLAN = {
     }
 }
 
-@pytest.mark.skipif(os.environ.get("GITHUB_ACTIONS") != "true", reason="Hosted public audit only")
+@pytest.mark.skipif(
+    os.environ.get("GITHUB_ACTIONS") != "true", reason="Hosted public audit only"
+)
 def test_public_pypi_release(tmp_path):
     with urllib.request.urlopen("https://pypi.org/pypi/gazeaudit/0.3.0/json", timeout=60) as response:
         metadata = json.load(response)
@@ -43,8 +44,23 @@ def test_public_pypi_release(tmp_path):
     environment = tmp_path / "clean"
     venv.EnvBuilder(with_pip=True).create(environment)
     python = environment / "bin" / "python"
-    env = {k:v for k,v in os.environ.items() if not k.startswith("PIP_") and k not in ("PYTHONPATH","PYTHONHOME")}
+    env = {
+        k: v for k, v in os.environ.items()
+        if not k.startswith("PIP_") and k not in ("PYTHONPATH", "PYTHONHOME")
+    }
     env["PIP_CONFIG_FILE"] = os.devnull
-    subprocess.run([str(python), "-I", "-m", "pip", "--isolated", "install", "--no-cache-dir", "--index-url", "https://pypi.org/simple", "gazeaudit==0.3.0"], cwd=tmp_path, env=env, check=True, timeout=180)
-    subprocess.run([str(python), "-I", "-c", "import gazeaudit; from importlib.metadata import version; assert version('gazeaudit') == '0.3.0'; print('PUBLIC_PYPI_0_3_0_IMPORT_PASS')"], cwd=tmp_path, env=env, check=True, timeout=60)
-    subprocess.run([str(python), "-I", "-m", "pip", "check"], cwd=tmp_path, env=env, check=True, timeout=60)
+    subprocess.run(
+        [str(python), "-I", "-m", "pip", "--isolated", "install", "--no-cache-dir",
+         "--index-url", "https://pypi.org/simple", "gazeaudit==0.3.0"],
+        cwd=tmp_path, env=env, check=True, timeout=180,
+    )
+    subprocess.run(
+        [str(python), "-I", "-c",
+         "import gazeaudit; from importlib.metadata import version; "
+         "assert version('gazeaudit') == '0.3.0'; print('PUBLIC_PYPI_0_3_0_IMPORT_PASS')"],
+        cwd=tmp_path, env=env, check=True, timeout=60,
+    )
+    subprocess.run(
+        [str(python), "-I", "-m", "pip", "check"],
+        cwd=tmp_path, env=env, check=True, timeout=60,
+    )
