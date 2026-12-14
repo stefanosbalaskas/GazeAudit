@@ -1,0 +1,810 @@
+{
+  "schema": "gazeaudit-retention-inventory-v1",
+  "date": "2026-12-15",
+  "purpose": "Preserve identities before any future branch or artifact housekeeping; this inventory does not by itself archive Git objects or artifact bytes.",
+  "main": "eb3059f64c4ae12922ae3fab8de3c319d1c6e429",
+  "branch_count": 150,
+  "branches": [
+    {
+      "name": "coverage/bulk-artifact-integrity-20260921",
+      "head": "98c6684b5f7883a54618061632198bf3dbf715fa",
+      "protected": false
+    },
+    {
+      "name": "coverage/bulk-execution-readiness-20260921",
+      "head": "92df2d8622164ac4ecb46df7c74f443e66fea45d",
+      "protected": false
+    },
+    {
+      "name": "coverage/bulk-execution-serialization-20260921",
+      "head": "f0a0f89c720c0035947ff38ef3236b456bb084c8",
+      "protected": false
+    },
+    {
+      "name": "coverage/bulk-freeze-network-20260921",
+      "head": "50277f0154fbab23cbb0b4dc0c9925a40b13affd",
+      "protected": false
+    },
+    {
+      "name": "coverage/bulk-interop-revision-20260921",
+      "head": "005002786f6afc3aa78056ac4ae249ce2f71eeac",
+      "protected": false
+    },
+    {
+      "name": "coverage/bulk-scientific-contracts-20260921",
+      "head": "a09b23cf84e9934494107ebd66ceee32084bf3fe",
+      "protected": false
+    },
+    {
+      "name": "coverage/bulk-small-guardrails-20260921",
+      "head": "eedc8ea74bdc606597ffae158790c19500980bd4",
+      "protected": false
+    },
+    {
+      "name": "coverage/bulk-source-contracts-20260921",
+      "head": "bb1330d5985ae1e175548d047a901eab9c952810",
+      "protected": false
+    },
+    {
+      "name": "coverage/bulk-streaming-plotting-20260921",
+      "head": "22de8e6206cac2388bdf624ddd98dd7252212a11",
+      "protected": false
+    },
+    {
+      "name": "coverage/final-100-lines-20260921",
+      "head": "f4c821c9c572dc65895e526fcf15793fb42e1532",
+      "protected": false
+    },
+    {
+      "name": "dev/aoi-effect-uncertainty-propagation",
+      "head": "de9f811c0fded24de56fb6a2b8722daad8f1ec3c",
+      "protected": false
+    },
+    {
+      "name": "dev/aoi-uncertainty-benchmark",
+      "head": "f3cccc4f113e5aa6bbf2a2a8bb49914e6c08485b",
+      "protected": false
+    },
+    {
+      "name": "dev/aoi-uncertainty-protocol-artifacts",
+      "head": "69e3257e85039f417c8d4ec3dd9015065fb99e28",
+      "protected": false
+    },
+    {
+      "name": "dev/bids-eyetrack-reader",
+      "head": "f813c74f5efc0f101143b19e4fbf83ac900e6baa",
+      "protected": false
+    },
+    {
+      "name": "dev/bids-eyetrack-reader-clean",
+      "head": "9ff3a1471dc80e892875dc057b19dd9619533fb6",
+      "protected": false
+    },
+    {
+      "name": "dev/conclusion-recovery-benchmark",
+      "head": "5c9608abe2b89041ae4cf20d129ba9e78717fd12",
+      "protected": false
+    },
+    {
+      "name": "dev/gazebase-execution-runner",
+      "head": "ef44f825c4cea74eb10f7d884bddd1967727f56e",
+      "protected": false
+    },
+    {
+      "name": "dev/gazebase-failure-partitions",
+      "head": "853cfbb58d1f952bbc781d1ee87a513db4029e47",
+      "protected": false
+    },
+    {
+      "name": "dev/gazebase-multidetector-protocol",
+      "head": "ed6209b5cf1a51e2932da76ce3c1311cfa2901ce",
+      "protected": false
+    },
+    {
+      "name": "dev/gazebase-partitioned-execution",
+      "head": "4ed0868905b3b3dc65b36d2dcb8b9fca4ed26437",
+      "protected": false
+    },
+    {
+      "name": "dev/gazebase-real-data-artifacts",
+      "head": "0a6f9f2b994a6eb30c5d7f47d8d4402420b4cc20",
+      "protected": false
+    },
+    {
+      "name": "dev/grouped-spatial-error-models",
+      "head": "b33598c0b9ecc86893c93371dcf4baac32cb13e1",
+      "protected": false
+    },
+    {
+      "name": "dev/interoperability-foundation",
+      "head": "be2019ec1cd914adaaa0517e67fac4a898754419",
+      "protected": false
+    },
+    {
+      "name": "dev/known-effect-sampling",
+      "head": "2eab4e7606084e7a75af0068f066a9a7c7c10a73",
+      "protected": false
+    },
+    {
+      "name": "dev/missingness-provenance",
+      "head": "2ab2960e6d1ef0a9e16f6c31c7b3037edc270224",
+      "protected": false
+    },
+    {
+      "name": "dev/missingness-provenance-clean",
+      "head": "05babb1ecd5add0fe24a53f1df8c96668eec7877",
+      "protected": false
+    },
+    {
+      "name": "dev/multidetector-task-contrast",
+      "head": "ae36ce09923c312b7e4cf65b5da893e3e39b6574",
+      "protected": false
+    },
+    {
+      "name": "dev/mvp-foundation",
+      "head": "60031e297bd7c195b801aee28044f1d911e5bec9",
+      "protected": false
+    },
+    {
+      "name": "dev/publication-validation-bundle",
+      "head": "cbaca63f09a2a0ace099d26d7bbf90a91489cee8",
+      "protected": false
+    },
+    {
+      "name": "dev/verify-public-0.3.0",
+      "head": "c5e6868119354e98f103e6679f02a7cc560f13aa",
+      "protected": false
+    },
+    {
+      "name": "dev/verify-zenodo-030",
+      "head": "13e3ff45178a3529b90e67ba8fdc7d8a0dd76382",
+      "protected": false
+    },
+    {
+      "name": "docs/aoi-uncertainty-interpretation-center",
+      "head": "ac992cc7bfc8642384e55f1c02060290dd64091e",
+      "protected": false
+    },
+    {
+      "name": "docs/api-contract-cards",
+      "head": "275a1cbd87f35680dae0a77b13d13b88d24fd22a",
+      "protected": false
+    },
+    {
+      "name": "docs/api-pathways-deep-links",
+      "head": "ba4a9a5dd6ca7f97c39c18bcf8a8ff1c44d6ab20",
+      "protected": false
+    },
+    {
+      "name": "docs/audit-journey-showcase",
+      "head": "b3bc98de7956c90a744a30c68eb9857402198c40",
+      "protected": false
+    },
+    {
+      "name": "docs/audit-mistakes-publication-example",
+      "head": "7bc6869516b29f75643d653bc48b9f6bdfda06bb",
+      "protected": false
+    },
+    {
+      "name": "docs/audit-planner-0.1.0",
+      "head": "5e21d318608e0805bec7828a55dca4990870849b",
+      "protected": false
+    },
+    {
+      "name": "docs/audit-record-lineage",
+      "head": "95f1e20882fa1d85190d083fec7d668888e72caf",
+      "protected": false
+    },
+    {
+      "name": "docs/conclusion-rule-design-center",
+      "head": "bf718a3a01a0e014624e25c0ef930b025d9504d4",
+      "protected": false
+    },
+    {
+      "name": "docs/contextual-related-content",
+      "head": "a7ee34468f9adedaebd235c0b00df99b14d0303f",
+      "protected": false
+    },
+    {
+      "name": "docs/data-contract-center",
+      "head": "dee301876b872246978a7d0b3aa381980bd84cfc",
+      "protected": false
+    },
+    {
+      "name": "docs/data-mapping-provenance",
+      "head": "cdc3819c40cc09ad4c93b60d5d4721b9b0b097dc",
+      "protected": false
+    },
+    {
+      "name": "docs/decision-aware-visual-navigation",
+      "head": "4345e4fb5e9464287c7c2726a3fb643ea9a5a35a",
+      "protected": false
+    },
+    {
+      "name": "docs/documentation-compass-standards",
+      "head": "d6523d1b7d90ba3c2832b9079e9a331d6fe684cf",
+      "protected": false
+    },
+    {
+      "name": "docs/endpoint-definition-handoff",
+      "head": "178b57e45fab593b4d2738dff2dadf06a4879ed9",
+      "protected": false
+    },
+    {
+      "name": "docs/evidence-discovery-0.1.0",
+      "head": "7a9dacc05ce31ca5d4c90116f428d2203e5b648e",
+      "protected": false
+    },
+    {
+      "name": "docs/evidence-map",
+      "head": "c973e141da57e24b1c7840e06661a2a9fb271411",
+      "protected": false
+    },
+    {
+      "name": "docs/example-catalog-contracts",
+      "head": "147d74c8071e6bc04e9a54947e886f6c51b8d24b",
+      "protected": false
+    },
+    {
+      "name": "docs/executable-code-ux",
+      "head": "b814538e969305f3db498db4ddeb131156353975",
+      "protected": false
+    },
+    {
+      "name": "docs/execution-ledger-recovery-center",
+      "head": "fa9d736d3186e4afd2ac1490197cfdda88ccc870",
+      "protected": false
+    },
+    {
+      "name": "docs/final-resubmission-handoff",
+      "head": "8865ff2ae0871e5aa7572f0097249bd641580257",
+      "protected": false
+    },
+    {
+      "name": "docs/first-audit-runbook",
+      "head": "32ac06635a764c7925c9880fed4bd2dacad8da03",
+      "protected": false
+    },
+    {
+      "name": "docs/global-navigation-ia",
+      "head": "330000fe9157d0b8e76067b74f2866ae95751691",
+      "protected": false
+    },
+    {
+      "name": "docs/grouped-search-reference-ux",
+      "head": "4cc52e3d7946293257de8b7a7a5ef17d868e9666",
+      "protected": false
+    },
+    {
+      "name": "docs/guided-next-step-onboarding",
+      "head": "05da78bcdd6e3d0be1b8e320fd9d4a037ffb931f",
+      "protected": false
+    },
+    {
+      "name": "docs/install-environment-center",
+      "head": "2219c4ac8726799a9216e5124f28c93a24a04cae",
+      "protected": false
+    },
+    {
+      "name": "docs/landing-planner-a11y-0.1.0",
+      "head": "1736d6419def6b63effe98bf3b418dc348d4ce75",
+      "protected": false
+    },
+    {
+      "name": "docs/manuscript-review-readiness",
+      "head": "db397bc50a788bfe99befce88d052aa785388de2",
+      "protected": false
+    },
+    {
+      "name": "docs/method-explorer-0.1.0",
+      "head": "d8a43a200c636cd344da300da2b203a39f725b58",
+      "protected": false
+    },
+    {
+      "name": "docs/onboarding-navigation-ux",
+      "head": "008afcb4eb5fdce1ef970616ab43e50f479d7858",
+      "protected": false
+    },
+    {
+      "name": "docs/output-bundle-explorer",
+      "head": "b5295854097d6710525bf51bfc58daf5883d39eb",
+      "protected": false
+    },
+    {
+      "name": "docs/page-intent-example-handoff",
+      "head": "ea9e8504f4664c7cbff4bc60846b4d3007b08a3d",
+      "protected": false
+    },
+    {
+      "name": "docs/persistent-manuscript-review-navigation",
+      "head": "0307688f8f209fb66bdc8f612af193bb162a1ffd",
+      "protected": false
+    },
+    {
+      "name": "docs/persistent-research-guidance",
+      "head": "a873cccb93ea9f781c7e717fc51e9902bd986463",
+      "protected": false
+    },
+    {
+      "name": "docs/planner-handoff-mobile-nav-0.1.0",
+      "head": "7281794456f16a4eae7ab42a96e2b0e223fe85b6",
+      "protected": false
+    },
+    {
+      "name": "docs/practical-surface-discovery",
+      "head": "890a0969b43749c3293b86451df53ac6f92ee23c",
+      "protected": false
+    },
+    {
+      "name": "docs/practical-workspace-polish",
+      "head": "6a53114d4b3424e9f6f8d595e05b8322db88b28a",
+      "protected": false
+    },
+    {
+      "name": "docs/readiness-policy-design-center",
+      "head": "2499b9bf106cf35f5dd6108e88c1c840ab06be50",
+      "protected": false
+    },
+    {
+      "name": "docs/reference-hub-lookup",
+      "head": "b1fb2cce660114106e56d24cb51910d461e837c0",
+      "protected": false
+    },
+    {
+      "name": "docs/reporting-claim-boundary-center",
+      "head": "e65591de41bb03e0bc0fafc620ba69cc559c42e1",
+      "protected": false
+    },
+    {
+      "name": "docs/research-search-facets",
+      "head": "7931485f3179a8862396495e8f03af33e8d115cd",
+      "protected": false
+    },
+    {
+      "name": "docs/researcher-guidance-examples",
+      "head": "4a455c4cbfacafa4ff5f167cf9788493a32c65c3",
+      "protected": false
+    },
+    {
+      "name": "docs/researcher-utilities-0.1.0",
+      "head": "0df7992a7e581dd55360a2d76ea23e84adfb8ceb",
+      "protected": false
+    },
+    {
+      "name": "docs/researcher-workflow-accessibility-0.1.0",
+      "head": "bbab290941f953d9b7f378f68fbd400e1c394401",
+      "protected": false
+    },
+    {
+      "name": "docs/researcher-workspace-0.1.0",
+      "head": "923abec6afe8f9da5cdd29bb52a602d94069b316",
+      "protected": false
+    },
+    {
+      "name": "docs/result-interpretation-paths",
+      "head": "67f7a80fac73930c7915a0dde004938aeff01b18",
+      "protected": false
+    },
+    {
+      "name": "docs/reviewer-amendment-workflow",
+      "head": "d2e96dbc6652d441441ce673b1697c35bac301a8",
+      "protected": false
+    },
+    {
+      "name": "docs/reviewer-handoff-guidance",
+      "head": "14e7c238fa76cd684c33c99f96f2defb89135575",
+      "protected": false
+    },
+    {
+      "name": "docs/revision-discovery-quickstart",
+      "head": "59eda4b1df79c3fb7b7ae1cc0f02fd2b8fd8adb4",
+      "protected": false
+    },
+    {
+      "name": "docs/revision-response-workflow",
+      "head": "f0de972d855bef8d64a98526c02635ec65734bae",
+      "protected": false
+    },
+    {
+      "name": "docs/revision-stage-global-discovery",
+      "head": "4ca3391be6cc227c0247b1afdbfe20e4592ffdec",
+      "protected": false
+    },
+    {
+      "name": "docs/revision-toolkit-discovery",
+      "head": "7f291f48862a01781f353ba7564b1581d1a6fd77",
+      "protected": false
+    },
+    {
+      "name": "docs/robustness-diagnostics-center",
+      "head": "aafc55a615711dd8489f2403c75689d477bd0978",
+      "protected": false
+    },
+    {
+      "name": "docs/robustness-diagnostics-interpretation-center",
+      "head": "aa028d53aa526e430c3bc6e3080176baeab0ddba",
+      "protected": false
+    },
+    {
+      "name": "docs/sampling-missingness-sensitivity-center",
+      "head": "21f63d1be2f6087126a09f3010392cba80f82fad",
+      "protected": false
+    },
+    {
+      "name": "docs/site-experience-0.1.0",
+      "head": "0b9174f167dbb55d4bc5e468d7987ac05d03ffb7",
+      "protected": false
+    },
+    {
+      "name": "docs/site-governance-discovery",
+      "head": "6656910383499be3bf6d48c06f27aa2dc27ef6a7",
+      "protected": false
+    },
+    {
+      "name": "docs/site-learning-optimization-2026-09",
+      "head": "e1101125681630bc1e211458118d244ba62b3fb7",
+      "protected": false
+    },
+    {
+      "name": "docs/source-api-reference",
+      "head": "90b8060539ccd550f89046ad60de2393241563d4",
+      "protected": false
+    },
+    {
+      "name": "docs/specification-space-declaration-center",
+      "head": "cfcd46ff1f321f7bf7fd052f5f65a07e83663295",
+      "protected": false
+    },
+    {
+      "name": "docs/structural-qc-issue-clinic",
+      "head": "f87ea26f71ad0409c953e59b750d36eb07428ac2",
+      "protected": false
+    },
+    {
+      "name": "docs/troubleshooting-center-recovery",
+      "head": "bae453ce75e41bc51638872765086a7719812b76",
+      "protected": false
+    },
+    {
+      "name": "docs/visual-research-experience",
+      "head": "b55f1d5680dbe16ba1b0a925b2157931bc1a1f05",
+      "protected": false
+    },
+    {
+      "name": "feat/empirical-data-quality-evidence-20260921",
+      "head": "8c821f8e24764f93e4f1da84e998428567debfc1",
+      "protected": false
+    },
+    {
+      "name": "feat/reproducibility-package-workflow",
+      "head": "2388ed399d17724dba4b9cc7ef8b8e5a35647eb3",
+      "protected": false
+    },
+    {
+      "name": "feature/analysis-readiness-gallery",
+      "head": "6adebcbe7fc130c757e45d34a8ddb3dd93c9a5a9",
+      "protected": false
+    },
+    {
+      "name": "feature/study-preflight-qc",
+      "head": "9b1fc9d2a5a0ef9f1882ef67bb67063ffbef3f4d",
+      "protected": false
+    },
+    {
+      "name": "feature/study-qc-provenance",
+      "head": "1fd1ee0d4917d46c3558d07241b266bf345eccfb",
+      "protected": false
+    },
+    {
+      "name": "fix/execution-attempt-consistency",
+      "head": "d2b3890e1e09ffaff72999fba030e82f9e777e5e",
+      "protected": false
+    },
+    {
+      "name": "fix/pedrotti-byte-transfer-fallback",
+      "head": "1101950229f112acd25b3d9fba491997f2998546",
+      "protected": false
+    },
+    {
+      "name": "fix/pedrotti-canonical-download-url",
+      "head": "a5c3e03806f8cebb4211ed2de1c6641dbe3bd922",
+      "protected": false
+    },
+    {
+      "name": "fix/pedrotti-metadata-outage-fallback",
+      "head": "b92256cb736c4d53fb9ccd4db82a87a68082dcaa",
+      "protected": false
+    },
+    {
+      "name": "fix/pedrotti-zenodo-metadata-fallback",
+      "head": "440aa1aa925437968de56a3e19e4f9a18ea643ba",
+      "protected": false
+    },
+    {
+      "name": "main",
+      "head": "eb3059f64c4ae12922ae3fab8de3c319d1c6e429",
+      "protected": false
+    },
+    {
+      "name": "release/distribution-qualification",
+      "head": "b4300ad60f68305fc4a37c2614af572259949ade",
+      "protected": false
+    },
+    {
+      "name": "release/document-0.3.0-publication",
+      "head": "575fb4de413ac6853d49a583d47a39c58b9cc2e7",
+      "protected": false
+    },
+    {
+      "name": "release/finalize-external-publication-0.1.0",
+      "head": "4bdb1bab2880079b3923f24f75c4ee9846c9cfc7",
+      "protected": false
+    },
+    {
+      "name": "release/github-0.1.0-publication",
+      "head": "5529ab8113af46e4d7c8b103225b636619cf1bd2",
+      "protected": false
+    },
+    {
+      "name": "release/post-mvp-metadata",
+      "head": "8e058061461224aa725c987e46d2d1e540903ea6",
+      "protected": false
+    },
+    {
+      "name": "release/prepare-0.3.0-external",
+      "head": "cb02c4591d25fadeebb43a55e9df29ddd7c1c666",
+      "protected": false
+    },
+    {
+      "name": "release/prepare-0.3.0",
+      "head": "e72aff9869347d5babe1a49f682554d7414af007",
+      "protected": false
+    },
+    {
+      "name": "release/publication-0.3.0",
+      "head": "4ea47e2353818fb1762b8015a21d60999686cb72",
+      "protected": false
+    },
+    {
+      "name": "release/publication-bundle",
+      "head": "5b74d04c6299ecc6576b9965639da0070793d9f2",
+      "protected": false
+    },
+    {
+      "name": "release/publish-0.3.0-github",
+      "head": "b1d851c16b853dfebc69e523e4c249050d2603ee",
+      "protected": false
+    },
+    {
+      "name": "release/pypi-zenodo-0.1.0",
+      "head": "7dd698527b767b12c7adab3b2e7ddaa982e3d61e",
+      "protected": false
+    },
+    {
+      "name": "release/reconcile-zenodo-0.3.0",
+      "head": "2cee396caaf9b234021b23e4de415f3a00739a62",
+      "protected": false
+    },
+    {
+      "name": "release/0.1.0-candidate",
+      "head": "bc47795de7a1e9ee524d22ed25ad0fabb3b947c6",
+      "protected": false
+    },
+    {
+      "name": "release/0.2.0-external-20260921",
+      "head": "b2208fd5341933e215d4754ef5c41b23b82e2501",
+      "protected": false
+    },
+    {
+      "name": "release/0.2.0-prep-20260921",
+      "head": "7209e84f0a4c5bcf782a9a1ad2692bee63411eec",
+      "protected": false
+    },
+    {
+      "name": "release/0.2.0-publication-20260921",
+      "head": "caead45f4ec428b5ace53c16d0063e001973e6c7",
+      "protected": false
+    },
+    {
+      "name": "release/0.2.0-verification-20260921",
+      "head": "cbdd226b76a203b55bd23127d8d1fb07f88c469e",
+      "protected": false
+    },
+    {
+      "name": "research/reviewer-closure-evidence-20261214",
+      "head": "8398770019198809b0baaaa6eb66b7b28b1cbc81",
+      "protected": false
+    },
+    {
+      "name": "results/korthals-v2-first-execution-record",
+      "head": "66b1591ed3b4bed345e51a27766a23544f0befa0",
+      "protected": false
+    },
+    {
+      "name": "tmp-noop",
+      "head": "86b8aaa962f4eaee11fe3bc216bbe0c019a29d2a",
+      "protected": false
+    },
+    {
+      "name": "validation/gazebase-first-real-execution-v1",
+      "head": "937559e34b95869a7c25425ee5122e84d6953bb9",
+      "protected": false
+    },
+    {
+      "name": "validation/gazebase-partitioned-real-execution-v1",
+      "head": "906edeb4921da2e990c4c24b0f738dec1f84a2e5",
+      "protected": false
+    },
+    {
+      "name": "validation/gazebase-reviewer21-20261214",
+      "head": "750e191069abd5a16d5a6016e781d8f6eedd50b3",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-aoi-execution-v1",
+      "head": "f6cb44147ce1e68aca3acc4d73ffda5ca6752034",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-aoi-protocol-v1",
+      "head": "1bd4cfa2abdc237b983b44a6ad089b4f8beb2396",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-memory-bounded-intake-v2",
+      "head": "6f3b99019efe246a62215afc2d782ad4e227c915",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-osf-resume-v2",
+      "head": "96acd325a31057f01ed88b57705d5ed04c49d4f1",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-pandas2-compat-v1",
+      "head": "01721b69ff48bb83e7ae490aa2a988316aec0d7d",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-participant-id-dtype-v1",
+      "head": "b8defe2bdd4a1ac25aa9299762c2c4d079bcf356",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-scientific-execution-v2",
+      "head": "bfaaa1f5e4a2b44f3919c82e9df9848595a339e1",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-source-freeze-v1",
+      "head": "294343fb5a98ea9ec15915bcd226e09ba69b5d70",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-source-id-coercion-v1",
+      "head": "26b8d88f0c7e5597d9414b889211efdb32fe7f69",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-source-intake-v1",
+      "head": "524e991561a9a85552c9c071fe8d4b617631d9a6",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-source-lock-v2",
+      "head": "a34992a9d77ca27c81f5d3435c5a8554f4e73193",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-target-timeline-v1",
+      "head": "cc1787673c2cfcc3b5696261feb43c71f5190ece",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-tutorial-scope-v1",
+      "head": "41d11555d17bab7f8f2360b529abdd4ee2dfd215",
+      "protected": false
+    },
+    {
+      "name": "validation/korthals-zero-finite-cell-v2",
+      "head": "784818d7961bbaf2282cb01884cd9cd75d0288ac",
+      "protected": false
+    },
+    {
+      "name": "validation/native-quality-20261214",
+      "head": "e08d76dc6148994d86b08a239cbca60660e90699",
+      "protected": false
+    },
+    {
+      "name": "validation/nh-pooled-threshold-20261214",
+      "head": "925b7cd9121cdced62a573c508325671313322e5",
+      "protected": false
+    },
+    {
+      "name": "validation/pedrotti-sampling-missingness-protocol-v1",
+      "head": "25b9a20b3b8177e4db7edbd675db944d29504441",
+      "protected": false
+    },
+    {
+      "name": "validation/pedrotti-scientific-execution",
+      "head": "da8e3287b8cb115d253ccbcd97c8dc179161b0a1",
+      "protected": false
+    },
+    {
+      "name": "validation/pedrotti-source-freeze-v1",
+      "head": "99be2a9fcb681699fe2e163d090019f019db3dd0",
+      "protected": false
+    },
+    {
+      "name": "validation/pedrotti-source-lock",
+      "head": "86edd31a5c9816c1b49262b04ecc9b6f0c804fd5",
+      "protected": false
+    },
+    {
+      "name": "validation/reviewer-closure-20261214",
+      "head": "d8b2e585f9a9c589ab1c9379953511a964ee9d04",
+      "protected": false
+    },
+    {
+      "name": "validation/spatial-reproducibility-20261214",
+      "head": "1bece9053bcc828a616a63d8fecf633aa21f8574",
+      "protected": false
+    },
+    {
+      "name": "validation/stage2-cloud-20261214",
+      "head": "446e44e94203f6795699e38b7286764ddca91250",
+      "protected": false
+    }
+  ],
+  "reviewer_artifacts": [
+    {
+      "id": 16811421802,
+      "name": "reviewer-nh-pooled-925b7cd9121cdced62a573c508325671313322e5",
+      "sha256": "87eb773052672f13929caef34c1fae7391c97166065ea3f85a9f8f7874d5daa4",
+      "size_bytes": 843,
+      "expires_at": "2027-03-14T21:16:44Z",
+      "run": 49394899721
+    },
+    {
+      "id": 16810046076,
+      "name": "reviewer-gazebase-empirical-750e191069abd5a16d5a6016e781d8f6eedd50b3",
+      "sha256": "0c396c1ec1ea3589fce6114a961abe9ead977b34bc87a0b249f488525da19dd7",
+      "size_bytes": 1209,
+      "expires_at": "2027-03-14T20:42:09Z",
+      "run": 49387942624
+    },
+    {
+      "id": 16809984362,
+      "name": "reviewer-pedrotti-d8b2e585f9a9c589ab1c9379953511a964ee9d04",
+      "sha256": "7a719ec397338d359ce37f31406276811bed16c57eb85f26605c4bef65a07cae",
+      "size_bytes": 11227,
+      "expires_at": "2027-03-14T20:38:49Z",
+      "run": 49387278505
+    },
+    {
+      "id": 16807632141,
+      "name": "korthals-native-quality-aggregate-d8b2e585f9a9c589ab1c9379953511a964ee9d04",
+      "sha256": "5b6d150931fabbb1e8443c22562a3d3c6cdbc7aa426220160e78a587931aa29a",
+      "size_bytes": 2433,
+      "expires_at": "2027-01-13T20:47:55Z",
+      "run": 49387278647
+    },
+    {
+      "id": 16807384116,
+      "name": "reviewer-korthals-specs-d8b2e585f9a9c589ab1c9379953511a964ee9d04",
+      "sha256": "4dbcd73b84cb4fe2caad33c3c3b81dd04b7d89e5d95e9c8427716b39705b3fac",
+      "size_bytes": 2828,
+      "expires_at": "2027-03-14T20:38:49Z",
+      "run": 49387278647
+    },
+    {
+      "id": 16805783918,
+      "name": "reviewer-gazebase-synthetic-750e191069abd5a16d5a6016e781d8f6eedd50b3",
+      "sha256": "bb4133868483a8888b7bc1833dd111eda19d8553a6323c1d068ed6248084005b",
+      "size_bytes": 836,
+      "expires_at": "2027-03-14T20:42:09Z",
+      "run": 49387942624
+    }
+  ],
+  "disposition": "No branch deletion or workflow artifact deletion. Retain all until permanent preservation and source terms are confirmed. Release tags and main unchanged."
+}

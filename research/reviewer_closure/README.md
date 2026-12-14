@@ -1,19 +1,22 @@
-# Reviewer-requested follow-up (2026-12-14)
+# Reviewer-requested follow-up: completed computational evidence
 
-Exploratory post-outcome research, separate from the immutable v0.3.0 release and original validation records. The original reviewer comments 3, 14, 17, 20 and 21 motivate the new protocols. See `protocol.json` and `gazebase_protocol.json`.
+This research archive is separate from the certified GazeAudit v0.3.0 release. The original frozen scientific records remain unchanged. The earlier intermediate status is preserved in the preceding commit. The five targeted computational investigations completed; author approval and interpretation boundaries remain.
 
-## Verified evidence to date
+| Request | Verified result |
+|---|---|
+| Native quality | 10 participants, 12 blocks, 9,902 eligible fixation runs; 72/72 checks; descriptive IID SEM |
+| Empirical specification space | 13/250 candidate combinations admissible in declared one-factor-at-a-time analysis, all negative; four reference estimates reproduced |
+| Spatial perturbation | 36 participants, 1,728 trials; 160 exploratory replicates with hypothetical pixel errors |
+| Missingness replay | 160 frozen estimates; none of 80 index-paired differences equal within 1e-10 |
+| Detector diagnostics | NH pooled and REMoDNaV segmented variants each achieve 322/322 paired coverage; NH reference deviation 27.34%, above historical 20% criterion |
 
-Synthetic detector probe [run 49387942624](https://github.com/stefanosbalaskas/GazeAudit/actions/runs/49387942624), job 152003992162, used pEYES 0.2.2, pymovements 0.28.0 and GazeAudit 0.3.0. All 12 direct-backend versus adapter result signatures agree. Both external detectors failed on leading or trailing missing values and the specified short-finite-run fixture with `ValueError: array must not contain infs or NaNs`. Finite segmentation processed the leading/trailing cases in these controlled examples but omitted very short runs. This demonstrates a mechanism, not the historical empirical cause or a general repair. Aggregate archive SHA-256 and ZIP CRC independently verified.
+## Evidence and preservation
 
-## Verified Korthals native standard errors
+`evidence/status.json` is the final computational status. `evidence/status_intermediate.json` retains the earlier snapshot. The [release](https://github.com/stefanosbalaskas/GazeAudit/releases/tag/v0.3.0) is unchanged. The six independently checksum-verified workflow archives are identified in `retention_inventory.json`; exact bytes are retained in the author-held evidence package. Workflow artifacts may expire; the inventory does not pretend otherwise. No unpublished manuscript, new individual-level observations, or raw recordings are uploaded here. Additional redistribution requires confirmation of source terms.
 
-Source lock passed, all 72 checks passed across 10 participants and 12 calibration blocks, 9,902 eligible reconstructed fixation runs. Participant-balanced nominal IID radial centroid SE = 0.006240151574899068 DVA (SD 0.0015120177696401067); horizontal and vertical SEs also archived. Independent coordinate-wise arithmetic matched the release's radial SEM to at most 1.734723475976807e-18 at block level. These are descriptive IID quantities, not serial-dependence-adjusted SEMs. Expected-sample loss remains unavailable. Aggregate files are in `evidence/korthals_native_sem/`.
+Execution commits:
+- [Native SEM and specification space, Pedrotti](https://github.com/stefanosbalaskas/GazeAudit/tree/d8b2e585f9a9c589ab1c9379953511a964ee9d04/research/reviewer_closure)
+- [Detector diagnostics](https://github.com/stefanosbalaskas/GazeAudit/tree/750e191069abd5a16d5a6016e781d8f6eedd50b3/research/reviewer_closure)
+- [NH pooled threshold](https://github.com/stefanosbalaskas/GazeAudit/tree/925b7cd9121cdced62a573c508325671313322e5/research/reviewer_closure)
 
-## Empirical qualification
-
-- Korthals native SEM and empirical specification space: run 49387278647.
-- Pedrotti locked replay and spatial perturbations: run 49387278505.
-- GazeBase original-stream and segmented exploratory diagnosis: run 49387942624, empirical job 152003992498.
-
-At this snapshot empirical executions are not certified complete. No manuscript estimates have been replaced. Public artifacts must remain aggregate-only; no original participant data or detailed individual records are redistributed. The historical classifications are preserved. No new package release or publication claim is implied.
+These post-outcome alternatives do not restore the historical GazeBase classification or establish event-label validity. No new release or claim of editorial acceptance.

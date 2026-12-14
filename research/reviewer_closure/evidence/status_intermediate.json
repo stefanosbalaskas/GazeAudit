@@ -1,0 +1,78 @@
+{
+  "schema": "gazeaudit-reviewer-closure-status-v1",
+  "date": "2026-12-14",
+  "release": "0.3.0",
+  "frozen_classifications_unchanged": true,
+  "comments": {
+    "3": {
+      "status": "verified_primary_empirical_metrics_complete",
+      "run": 49387278647,
+      "job": 152001638167,
+      "artifact": 16807632141,
+      "artifact_sha256": "5b6d150931fabbb1e8443c22562a3d3c6cdbc7aa426220160e78a587931aa29a",
+      "checks": "72/72",
+      "eligible_fixation_runs": 9902,
+      "scope": "Korthals native published block ranges; other datasets' calibration metrics not inferred",
+      "files": {
+        "quality_descriptives.csv": "3499ca49f14c0fe219fd575134fd210072226604e76cb40f59aa00fba8d537b3",
+        "summary.json": "9591b2ba74bd628c6b34c59336e81d3a0adec7dcbf8b6f34f14fb6956b520666"
+      }
+    },
+    "14": {
+      "status": "verified_empirical_execution_complete",
+      "run": 49387278647,
+      "job": 152001638167,
+      "artifact": 16807384116,
+      "artifact_sha256": "4dbcd73b84cb4fe2caad33c3c3b81dd04b7d89e5d95e9c8427716b39705b3fac",
+      "source_lock": "pass",
+      "participants": 10,
+      "trials": 914,
+      "observations": 448336,
+      "proposed": 250,
+      "evaluated": 13,
+      "excluded": 237,
+      "exclusions": {
+        "redundant": 124,
+        "outside_one_factor_at_a_time": 88,
+        "zero_covariance": 25
+      },
+      "negative": 13,
+      "reference_reproductions": "4/4",
+      "scope": "Fixed radius one-factor-at-a-time sensitivity; different radii are separate outcomes.",
+      "files": {
+        "original_space_recomputed.csv": "3064386bc57767be7093e4d4043d104f94194dc600701280e8214c338fcc510f",
+        "separate_radius_sensitivity.csv": "0629b9c70860cd0a70456ee1883c5bcca836b98f0f1a014443023ccf647d56f6",
+        "specification_curve.csv": "3bb2244dc43a51225f34bd6d1bb4c876ec21d75230b98a9e31aa7dbb13530b4a",
+        "specification_inventory.csv": "8ad4facee25611fd2196610f5c6af6a73bbf66ed66de961cee083b570acd2a00",
+        "summary.json": "60bac53acd7741b03e08b253106a9ada2be3611966915af2f45b8ca4c5c63413"
+      }
+    },
+    "17": {
+      "status": "empirical_execution_running",
+      "run": 49387278505
+    },
+    "20": {
+      "status": "empirical_execution_running",
+      "run": 49387278505
+    },
+    "21": {
+      "status": "synthetic_failure_reproduced_empirical_pending",
+      "run": 49387942624,
+      "synthetic_job": 152003992162,
+      "artifact": 16805783918,
+      "artifact_sha256": "bb4133868483a8888b7bc1833dd111eda19d8553a6323c1d068ed6248084005b",
+      "independent_zip_crc_and_sha256": "pass",
+      "backend_adapter_agreement": "12/12",
+      "initial_reporting_failure": {
+        "run": 49387627783,
+        "job": 152002873002,
+        "reason": "NumPy integer JSON serialization; corrected without changing the scientific procedure"
+      },
+      "empirical_job": 152003992498
+    }
+  },
+  "release_regression_fixture_check": {
+    "tests_passed": 58,
+    "scope": "released quality, spatial error, Pedrotti execution and GazeBase partition/failure tests; local Python 3.13.5, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0; not empirical validation"
+  }
+}
